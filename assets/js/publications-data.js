@@ -26,11 +26,16 @@
 var manualPublications = [
   {
     title: "Davlat korxonalarini raqamlashtirish orqali moliyaviy faoliyatni takomillashtirish",
-    authors: "Bakhriddinov, V.",
+    authors: "Choriyev F., Bakhriddinov, V.",
     venue: "Iqtisodiy taraqqiyot va tahlil",
     year: 2026,
     type: "journal",
-    links: [],
+    links: [
+      {
+        label: { uz: "Maqola", en: "Article" },
+        url: "https://www.neliti.com/publications/723196/prospects-for-improving-the-efficiency-of-financial-activities-through-the-digit",
+      },
+    ],
   },
   {
     title: "O'zbekistonda mahalla institutlarining bandlikni ta'minlashdagi o'rni",
