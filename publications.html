@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/style.css" />
+  <script>(function(){try{if(localStorage.getItem("site-theme")==="dark"){document.documentElement.setAttribute("data-theme","dark");}}catch(e){}})();</script>
 </head>
 <body data-page="publications" data-i18n-title="publications.pageTitle" data-i18n-desc="publications.pageDesc">
 
@@ -28,6 +29,7 @@
           <button type="button" data-lang="uz">UZ</button>
           <button type="button" data-lang="en">EN</button>
         </div>
+        <button type="button" class="theme-toggle" aria-label="Tun/kun rejimi"></button>
         <button class="nav-toggle" aria-label="Menyuni ochish" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
@@ -41,10 +43,13 @@
         <p class="eyebrow" data-i18n="publications.eyebrow">Tadqiqot natijalari</p>
         <h1 class="section-title" data-i18n="publications.title">Ilmiy nashrlarim</h1>
         <p class="section-description" data-i18n-html="publications.desc">
-          Jurnal maqolalari va boshqa ilmiy nashrlarimning ro'yxati, eng yangisidan boshlab. To'liq va
-          yangilanib turadigan ro'yxatni
+          Jurnal maqolalari va boshqa ilmiy nashrlarimning ro'yxati, eng yangisidan boshlab. To'liq
+          ro'yxatni
           <a href="https://scholar.google.com/citations?user=NvuegasAAAAJ&hl=ru">Google Scholar</a>
           va <a href="https://orcid.org/0000-0002-9169-5316">ORCID</a> profillarimda ko'rishingiz mumkin.
+        </p>
+        <p class="auto-note" data-i18n="publications.autoNote">
+          Bu ro'yxat ORCID profilimdagi yangi nashrlar bilan avtomatik ravishda to'ldirib boriladi.
         </p>
       </div>
     </section>
@@ -58,94 +63,7 @@
           <button class="filter-btn" data-filter="other" data-i18n="publications.filter.other">Boshqa</button>
         </div>
 
-        <div class="grid grid-2">
-          <div class="card publication-item" data-type="journal">
-            <div class="publication-meta">
-              <span class="tag" data-i18n="publications.tag.journal">Jurnal maqolasi</span>
-              <span class="publication-year">2026</span>
-            </div>
-            <h3>Davlat korxonalarini raqamlashtirish orqali moliyaviy faoliyatni takomillashtirish</h3>
-            <p class="publication-authors">Bakhriddinov, V.</p>
-            <p class="publication-venue">Iqtisodiy taraqqiyot va tahlil</p>
-          </div>
-
-          <div class="card publication-item" data-type="journal">
-            <div class="publication-meta">
-              <span class="tag" data-i18n="publications.tag.journal">Jurnal maqolasi</span>
-              <span class="publication-year">2025</span>
-            </div>
-            <h3>O'zbekistonda mahalla institutlarining bandlikni ta'minlashdagi o'rni</h3>
-            <p class="publication-authors">Bakhriddinov, V.</p>
-            <p class="publication-venue">Iqtisodiy taraqqiyot va tahlil</p>
-          </div>
-
-          <div class="card publication-item" data-type="journal">
-            <div class="publication-meta">
-              <span class="tag" data-i18n="publications.tag.journal">Jurnal maqolasi</span>
-              <span class="publication-year">2025</span>
-            </div>
-            <h3>Mahalla darajasida kambag'allik darajasini baholash</h3>
-            <p class="publication-authors">Bakhriddinov, V.</p>
-            <p class="publication-venue">Iqtisodiy taraqqiyot va tahlil</p>
-          </div>
-
-          <div class="card publication-item" data-type="chapter">
-            <div class="publication-meta">
-              <span class="tag" data-i18n="publications.tag.chapter">Kitob bo'limi</span>
-              <span class="publication-year">2025</span>
-            </div>
-            <h3>Forecasting and Assessing Economic Expenditures in the National Budget System Based on an Econometric Model</h3>
-            <p class="publication-authors">Bakhriddinov, V.</p>
-            <p class="publication-venue">Sustainability, Growth and Innovations: Future Perspectives</p>
-          </div>
-
-          <div class="card publication-item" data-type="other">
-            <div class="publication-meta">
-              <span class="tag" data-i18n="publications.tag.other">Boshqa</span>
-              <span class="publication-year">2025</span>
-            </div>
-            <h3>Multidimensional Analysis of Poverty: an Integrated Approach to Addressing Poverty in the Digital Economy</h3>
-            <p class="publication-authors">Sitora, A., Nargiza, S., Bazarbay, B., &amp; Bahriddinov, V.</p>
-            <p class="publication-venue">Repository Antis Publisher</p>
-          </div>
-
-          <div class="card publication-item" data-type="journal">
-            <div class="publication-meta">
-              <span class="tag" data-i18n="publications.tag.journal">Jurnal maqolasi</span>
-              <span class="publication-year">2024</span>
-            </div>
-            <h3>The Fusion of Inflation and Economic Growth: A Time Series Analysis</h3>
-            <p class="publication-authors">Hakimov, H., Bakhriddinov, V., Kodirov, U., &amp; Nabieva, N.</p>
-            <p class="publication-venue">Fusion: Practice and Applications, 15(2), pp. 112–120</p>
-            <p data-i18n="publications.item5.desc">
-              2000–2022 yillar bo'yicha O'zbekiston ma'lumotlari asosida inflatsiya va iqtisodiy o'sish
-              o'rtasidagi bog'liqlikni oddiy regressiya va chegara (threshold) regressiya modellari
-              yordamida tahlil qilaman.
-            </p>
-            <div class="card-links">
-              <a href="https://www.americaspg.com/articleinfo/3/show/2678" data-i18n="publications.linkArticle">Maqola</a>
-            </div>
-          </div>
-
-          <div class="card publication-item" data-type="journal">
-            <div class="publication-meta">
-              <span class="tag" data-i18n="publications.tag.journal">Jurnal maqolasi</span>
-              <span class="publication-year">2022</span>
-            </div>
-            <h3>The Nexus Between Inflation and Economic Growth in Uzbekistan: Threshold Regression Approach</h3>
-            <p class="publication-authors">Bakhriddinov, V.</p>
-            <p class="publication-venue">Research Trend in Technology and Management, 1(1), pp. 1–12</p>
-          </div>
-
-          <div class="card publication-item" data-type="other">
-            <div class="publication-meta">
-              <span class="tag" data-i18n="publications.tag.other">Boshqa</span>
-              <span class="publication-year">2022</span>
-            </div>
-            <h3>Inflation and Economic Growth in Uzbekistan: Is There Any Relationship?</h3>
-            <p class="publication-authors">Bakhriddinov, V.</p>
-          </div>
-        </div>
+        <div class="grid grid-2" id="publications-list"></div>
       </div>
     </section>
   </main>
@@ -157,6 +75,7 @@
     </div>
   </footer>
 
+  <script src="assets/js/publications-data.js"></script>
   <script src="assets/js/script.js"></script>
 </body>
 </html>
