@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bog'lanish | Bekzod Bakhriddinov</title>
+  <meta name="description" content="Bekzod Bakhriddinov bilan bog'lanish uchun aloqa ma'lumotlari va forma." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="contact">
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand"><span class="brand-mark">BB</span> Bekzod Bakhriddinov</a>
+      <button class="nav-toggle" aria-label="Menyuni ochish" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu">
+        <li><a href="index.html" data-page="home">Bosh sahifa</a></li>
+        <li><a href="about.html" data-page="about">Men haqimda</a></li>
+        <li><a href="research.html" data-page="research">Tadqiqotlar</a></li>
+        <li><a href="education.html" data-page="education">Ta'lim</a></li>
+        <li><a href="projects.html" data-page="projects">Loyihalar</a></li>
+        <li><a href="publications.html" data-page="publications">Ilmiy nashrlar</a></li>
+        <li><a href="contact.html" data-page="contact">Bog'lanish</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <p class="eyebrow">Bog'lanish</p>
+        <h1 class="section-title">Aloqa</h1>
+        <p class="section-description">
+          Hamkorlik, taklifnomalar yoki tadqiqotlarim haqida savollar bo'yicha bemalol murojaat qiling.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container contact-grid">
+        <div class="card">
+          <h3>Aloqa ma'lumotlari</h3>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-label">Elektron pochta</span>
+              <a href="mailto:vikor.bakhriddinov@gmail.com">vikor.bakhriddinov@gmail.com</a>
+            </li>
+            <li>
+              <span class="contact-label">Manzil</span>
+              Toshkent, O'zbekiston
+            </li>
+          </ul>
+
+          <h3 style="margin-top: 28px;">Havolalar</h3>
+          <div class="social-links">
+            <a href="#">Google Scholar</a>
+            <a href="#">GitHub</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">ORCID</a>
+          </div>
+
+          <a href="#" class="btn btn-secondary" style="margin-top: 24px;">CV yuklab olish</a>
+        </div>
+
+        <div class="card">
+          <h3>Xabar yuborish</h3>
+          <form class="contact-form" data-recipient="vikor.bakhriddinov@gmail.com">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Ism</label>
+                <input type="text" id="name" name="name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Elektron pochta</label>
+                <input type="email" id="email" name="email" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Mavzu</label>
+              <input type="text" id="subject" name="subject" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Xabar</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Xabar yuborish</button>
+            <p class="form-note">Bu tugma xabar oldindan to'ldirilgan holda pochta dasturingizni ochadi.</p>
+            <p class="form-status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>&copy; <span data-year></span> Bekzod Bakhriddinov</p>
+      <p>Toshkent, O'zbekiston</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
