@@ -9,36 +9,42 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
-<body data-page="publications">
+<body data-page="publications" data-i18n-title="publications.pageTitle" data-i18n-desc="publications.pageDesc">
 
   <header class="site-header">
     <div class="container navbar">
-      <a href="index.html" class="brand"><span class="brand-mark">VB</span> Vikorjon A. Bakhriddinov</a>
-      <button class="nav-toggle" aria-label="Menyuni ochish" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
+      <a href="index.html" class="brand"><span class="brand-mark">VB</span><span class="brand-name">Vikorjon A. Bakhriddinov</span></a>
       <ul class="nav-menu">
-        <li><a href="index.html" data-page="home">Bosh sahifa</a></li>
-        <li><a href="about.html" data-page="about">Men haqimda</a></li>
-        <li><a href="research.html" data-page="research">Tadqiqotlar</a></li>
-        <li><a href="education.html" data-page="education">Ta'lim</a></li>
-        <li><a href="projects.html" data-page="projects">Loyihalar</a></li>
-        <li><a href="publications.html" data-page="publications">Ilmiy nashrlar</a></li>
-        <li><a href="contact.html" data-page="contact">Bog'lanish</a></li>
+        <li><a href="index.html" data-page="home" data-i18n="nav.home">Bosh sahifa</a></li>
+        <li><a href="about.html" data-page="about" data-i18n="nav.about">Men haqimda</a></li>
+        <li><a href="research.html" data-page="research" data-i18n="nav.research">Tadqiqotlar</a></li>
+        <li><a href="education.html" data-page="education" data-i18n="nav.education">Ta'lim</a></li>
+        <li><a href="projects.html" data-page="projects" data-i18n="nav.projects">Loyihalar</a></li>
+        <li><a href="publications.html" data-page="publications" data-i18n="nav.publications">Ilmiy nashrlar</a></li>
+        <li><a href="contact.html" data-page="contact" data-i18n="nav.contact">Bog'lanish</a></li>
       </ul>
+      <div class="navbar-controls">
+        <div class="lang-switch">
+          <button type="button" data-lang="uz">UZ</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+        <button class="nav-toggle" aria-label="Menyuni ochish" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
   <main>
     <section class="page-header">
       <div class="container">
-        <p class="eyebrow">Tadqiqot natijalari</p>
-        <h1 class="section-title">Ilmiy nashrlar</h1>
-        <p class="section-description">
-          Bahriddinov Viqorjonning jurnal maqolalari va boshqa ilmiy nashrlari ro'yxati, eng yangisidan
-          boshlab. To'liq va yangilanib turadigan ro'yxat uning
+        <p class="eyebrow" data-i18n="publications.eyebrow">Tadqiqot natijalari</p>
+        <h1 class="section-title" data-i18n="publications.title">Ilmiy nashrlarim</h1>
+        <p class="section-description" data-i18n-html="publications.desc">
+          Jurnal maqolalari va boshqa ilmiy nashrlarimning ro'yxati, eng yangisidan boshlab. To'liq va
+          yangilanib turadigan ro'yxatni
           <a href="https://scholar.google.com/citations?user=NvuegasAAAAJ&hl=ru">Google Scholar</a>
-          va <a href="https://orcid.org/0000-0002-9169-5316">ORCID</a> profillarida mavjud.
+          va <a href="https://orcid.org/0000-0002-9169-5316">ORCID</a> profillarimda ko'rishingiz mumkin.
         </p>
       </div>
     </section>
@@ -46,16 +52,16 @@
     <section class="section section--tight">
       <div class="container">
         <div class="filter-bar">
-          <button class="filter-btn active" data-filter="all">Barchasi</button>
-          <button class="filter-btn" data-filter="journal">Jurnal maqolasi</button>
-          <button class="filter-btn" data-filter="chapter">Kitob bo'limi</button>
-          <button class="filter-btn" data-filter="other">Boshqa</button>
+          <button class="filter-btn active" data-filter="all" data-i18n="publications.filter.all">Barchasi</button>
+          <button class="filter-btn" data-filter="journal" data-i18n="publications.filter.journal">Jurnal maqolasi</button>
+          <button class="filter-btn" data-filter="chapter" data-i18n="publications.filter.chapter">Kitob bo'limi</button>
+          <button class="filter-btn" data-filter="other" data-i18n="publications.filter.other">Boshqa</button>
         </div>
 
         <div class="grid grid-2">
           <div class="card publication-item" data-type="journal">
             <div class="publication-meta">
-              <span class="tag">Jurnal maqolasi</span>
+              <span class="tag" data-i18n="publications.tag.journal">Jurnal maqolasi</span>
               <span class="publication-year">2026</span>
             </div>
             <h3>Davlat korxonalarini raqamlashtirish orqali moliyaviy faoliyatni takomillashtirish</h3>
@@ -65,7 +71,7 @@
 
           <div class="card publication-item" data-type="journal">
             <div class="publication-meta">
-              <span class="tag">Jurnal maqolasi</span>
+              <span class="tag" data-i18n="publications.tag.journal">Jurnal maqolasi</span>
               <span class="publication-year">2025</span>
             </div>
             <h3>O'zbekistonda mahalla institutlarining bandlikni ta'minlashdagi o'rni</h3>
@@ -75,7 +81,7 @@
 
           <div class="card publication-item" data-type="journal">
             <div class="publication-meta">
-              <span class="tag">Jurnal maqolasi</span>
+              <span class="tag" data-i18n="publications.tag.journal">Jurnal maqolasi</span>
               <span class="publication-year">2025</span>
             </div>
             <h3>Mahalla darajasida kambag'allik darajasini baholash</h3>
@@ -85,7 +91,7 @@
 
           <div class="card publication-item" data-type="chapter">
             <div class="publication-meta">
-              <span class="tag">Kitob bo'limi</span>
+              <span class="tag" data-i18n="publications.tag.chapter">Kitob bo'limi</span>
               <span class="publication-year">2025</span>
             </div>
             <h3>Forecasting and Assessing Economic Expenditures in the National Budget System Based on an Econometric Model</h3>
@@ -95,7 +101,7 @@
 
           <div class="card publication-item" data-type="other">
             <div class="publication-meta">
-              <span class="tag">Boshqa</span>
+              <span class="tag" data-i18n="publications.tag.other">Boshqa</span>
               <span class="publication-year">2025</span>
             </div>
             <h3>Multidimensional Analysis of Poverty: an Integrated Approach to Addressing Poverty in the Digital Economy</h3>
@@ -105,25 +111,25 @@
 
           <div class="card publication-item" data-type="journal">
             <div class="publication-meta">
-              <span class="tag">Jurnal maqolasi</span>
+              <span class="tag" data-i18n="publications.tag.journal">Jurnal maqolasi</span>
               <span class="publication-year">2024</span>
             </div>
             <h3>The Fusion of Inflation and Economic Growth: A Time Series Analysis</h3>
             <p class="publication-authors">Hakimov, H., Bakhriddinov, V., Kodirov, U., &amp; Nabieva, N.</p>
             <p class="publication-venue">Fusion: Practice and Applications, 15(2), pp. 112–120</p>
-            <p>
+            <p data-i18n="publications.item5.desc">
               2000–2022 yillar bo'yicha O'zbekiston ma'lumotlari asosida inflatsiya va iqtisodiy o'sish
               o'rtasidagi bog'liqlikni oddiy regressiya va chegara (threshold) regressiya modellari
-              yordamida tahlil qiladi.
+              yordamida tahlil qilaman.
             </p>
             <div class="card-links">
-              <a href="https://www.americaspg.com/articleinfo/3/show/2678">Maqola</a>
+              <a href="https://www.americaspg.com/articleinfo/3/show/2678" data-i18n="publications.linkArticle">Maqola</a>
             </div>
           </div>
 
           <div class="card publication-item" data-type="journal">
             <div class="publication-meta">
-              <span class="tag">Jurnal maqolasi</span>
+              <span class="tag" data-i18n="publications.tag.journal">Jurnal maqolasi</span>
               <span class="publication-year">2022</span>
             </div>
             <h3>The Nexus Between Inflation and Economic Growth in Uzbekistan: Threshold Regression Approach</h3>
@@ -133,7 +139,7 @@
 
           <div class="card publication-item" data-type="other">
             <div class="publication-meta">
-              <span class="tag">Boshqa</span>
+              <span class="tag" data-i18n="publications.tag.other">Boshqa</span>
               <span class="publication-year">2022</span>
             </div>
             <h3>Inflation and Economic Growth in Uzbekistan: Is There Any Relationship?</h3>
@@ -147,7 +153,7 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <p>&copy; <span data-year></span> Bahriddinov Viqorjon</p>
-      <p>Toshkent, O'zbekiston</p>
+      <p data-i18n="footer.location">Toshkent, O'zbekiston</p>
     </div>
   </footer>
 

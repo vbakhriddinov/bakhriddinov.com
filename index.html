@@ -9,23 +9,29 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
-<body data-page="home">
+<body data-page="home" data-i18n-title="home.pageTitle" data-i18n-desc="home.pageDesc">
 
   <header class="site-header">
     <div class="container navbar">
-      <a href="index.html" class="brand"><span class="brand-mark">VB</span> Vikorjon A. Bakhriddinov</a>
-      <button class="nav-toggle" aria-label="Menyuni ochish" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
+      <a href="index.html" class="brand"><span class="brand-mark">VB</span><span class="brand-name">Vikorjon A. Bakhriddinov</span></a>
       <ul class="nav-menu">
-        <li><a href="index.html" data-page="home">Bosh sahifa</a></li>
-        <li><a href="about.html" data-page="about">Men haqimda</a></li>
-        <li><a href="research.html" data-page="research">Tadqiqotlar</a></li>
-        <li><a href="education.html" data-page="education">Ta'lim</a></li>
-        <li><a href="projects.html" data-page="projects">Loyihalar</a></li>
-        <li><a href="publications.html" data-page="publications">Ilmiy nashrlar</a></li>
-        <li><a href="contact.html" data-page="contact">Bog'lanish</a></li>
+        <li><a href="index.html" data-page="home" data-i18n="nav.home">Bosh sahifa</a></li>
+        <li><a href="about.html" data-page="about" data-i18n="nav.about">Men haqimda</a></li>
+        <li><a href="research.html" data-page="research" data-i18n="nav.research">Tadqiqotlar</a></li>
+        <li><a href="education.html" data-page="education" data-i18n="nav.education">Ta'lim</a></li>
+        <li><a href="projects.html" data-page="projects" data-i18n="nav.projects">Loyihalar</a></li>
+        <li><a href="publications.html" data-page="publications" data-i18n="nav.publications">Ilmiy nashrlar</a></li>
+        <li><a href="contact.html" data-page="contact" data-i18n="nav.contact">Bog'lanish</a></li>
       </ul>
+      <div class="navbar-controls">
+        <div class="lang-switch">
+          <button type="button" data-lang="uz">UZ</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+        <button class="nav-toggle" aria-label="Menyuni ochish" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -33,43 +39,43 @@
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-content">
-          <p class="hero-tagline">Makroiqtisodiy siyosat &middot; Inflatsiyani targetlash &middot; Monetar va fiskal siyosat</p>
-          <h1 class="hero-name">Bahriddinov Viqorjon Akbar o'g'li</h1>
-          <p class="hero-title">Iqtisod fanlari bo'yicha PhD, dotsent (Associate Professor)</p>
-          <p class="hero-institution">Makroiqtisodiy siyosat va prognozlashtirish kafedrasi, Toshkent davlat iqtisodiyot universiteti</p>
-          <p class="hero-bio">
-            Bahriddinov Viqorjon (ingliz tilida Vikorjon A. Bakhriddinov) — makroiqtisodiy siyosat, inflatsiyani
-            targetlash va institutsional iqtisodiyot yo'nalishlarida tadqiqot olib boruvchi iqtisodchi va
-            o'qituvchi. U bakalavriat, magistratura va PhD ta'limining barchasini Toshkent davlat iqtisodiyot
-            universitetida olgan.
+          <p class="hero-tagline" data-i18n-html="home.hero.tagline">Makroiqtisodiy siyosat &middot; Inflatsiyani targetlash &middot; Monetar va fiskal siyosat</p>
+          <h1 class="hero-name" data-i18n="home.hero.name">Bahriddinov Viqorjon Akbar o'g'li</h1>
+          <p class="hero-title" data-i18n="home.hero.title">Iqtisod fanlari bo'yicha PhD, dotsent (Associate Professor)</p>
+          <p class="hero-institution" data-i18n="home.hero.institution">Makroiqtisodiy siyosat va prognozlashtirish kafedrasi, Toshkent davlat iqtisodiyot universiteti</p>
+          <p class="hero-bio" data-i18n="home.hero.bio">
+            Men — Bahriddinov Viqorjon (ingliz tilida Vikorjon A. Bakhriddinov), makroiqtisodiy siyosat,
+            inflatsiyani targetlash va institutsional iqtisodiyot yo'nalishlarida tadqiqot olib boradigan
+            iqtisodchi va o'qituvchiman. Bakalavriat, magistratura va PhD ta'limimning barchasini
+            Toshkent davlat iqtisodiyot universitetida olganman.
           </p>
           <div class="hero-actions">
-            <a href="publications.html" class="btn btn-primary">Nashrlarni ko'rish</a>
-            <a href="contact.html" class="btn btn-secondary">Bog'lanish</a>
+            <a href="publications.html" class="btn btn-primary" data-i18n="home.hero.viewPublications">Nashrlarni ko'rish</a>
+            <a href="contact.html" class="btn btn-secondary" data-i18n="home.hero.getInTouch">Bog'lanish</a>
           </div>
         </div>
         <div class="hero-image-wrap">
-          <img src="assets/images/profile-placeholder.svg" alt="Bahriddinov Viqorjon — profil rasmi" />
+          <img src="assets/images/profile.jpg" alt="Bahriddinov Viqorjon — profil rasmi" />
         </div>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <p class="eyebrow">Tadqiqot yo'nalishi</p>
-        <h2 class="section-title">Asosiy ilmiy qiziqishlar</h2>
+        <p class="eyebrow" data-i18n="home.interests.eyebrow">Tadqiqot yo'nalishi</p>
+        <h2 class="section-title" data-i18n="home.interests.title">Asosiy ilmiy qiziqishlarim</h2>
         <div class="grid grid-3" style="margin-top: 32px;">
           <div class="card">
-            <h3>Makroiqtisodiy siyosat</h3>
-            <p>Milliy iqtisodiyot barqarorligini ta'minlovchi makroiqtisodiy siyosat vositalarini tahlil qilish.</p>
+            <h3 data-i18n="home.interests.card1.title">Makroiqtisodiy siyosat</h3>
+            <p data-i18n="home.interests.card1.desc">Milliy iqtisodiyot barqarorligini ta'minlovchi makroiqtisodiy siyosat vositalarini tahlil qilaman.</p>
           </div>
           <div class="card">
-            <h3>Inflatsiyani targetlash</h3>
-            <p>O'zbekistonda inflatsiyani targetlash rejimining iqtisodiy o'sish va aholi turmush darajasiga ta'sirini baholash.</p>
+            <h3 data-i18n="home.interests.card2.title">Inflatsiyani targetlash</h3>
+            <p data-i18n="home.interests.card2.desc">O'zbekistonda inflatsiyani targetlash rejimining iqtisodiy o'sish va aholi turmush darajasiga ta'sirini baholayman.</p>
           </div>
           <div class="card">
-            <h3>Monetar va fiskal siyosat</h3>
-            <p>Monetar va fiskal siyosat choralarining institutsional asoslari va samaradorligini o'rganish.</p>
+            <h3 data-i18n-html="home.interests.card3.title">Monetar va fiskal siyosat</h3>
+            <p data-i18n="home.interests.card3.desc">Monetar va fiskal siyosat choralarining institutsional asoslari va samaradorligini o'rganaman.</p>
           </div>
         </div>
       </div>
@@ -77,55 +83,55 @@
 
     <section class="section">
       <div class="container">
-        <p class="eyebrow">So'nggi ishlar</p>
-        <h2 class="section-title">So'nggi nashrlar</h2>
+        <p class="eyebrow" data-i18n="home.pubs.eyebrow">So'nggi ishlar</p>
+        <h2 class="section-title" data-i18n="home.pubs.title">So'nggi nashrlarim</h2>
         <div class="grid grid-3" style="margin-top: 32px;">
           <div class="card">
-            <span class="tag">Jurnal maqolasi</span>
+            <span class="tag" data-i18n="publications.tag.journal">Jurnal maqolasi</span>
             <h3 style="margin-top: 14px;">Davlat korxonalarini raqamlashtirish orqali moliyaviy faoliyatni takomillashtirish</h3>
             <p class="publication-authors">Bakhriddinov, V.</p>
             <p class="publication-venue">Iqtisodiy taraqqiyot va tahlil, 2026</p>
           </div>
           <div class="card">
-            <span class="tag">Jurnal maqolasi</span>
+            <span class="tag" data-i18n="publications.tag.journal">Jurnal maqolasi</span>
             <h3 style="margin-top: 14px;">O'zbekistonda mahalla institutlarining bandlikni ta'minlashdagi o'rni</h3>
             <p class="publication-authors">Bakhriddinov, V.</p>
             <p class="publication-venue">Iqtisodiy taraqqiyot va tahlil, 2025</p>
           </div>
           <div class="card">
-            <span class="tag">Jurnal maqolasi</span>
+            <span class="tag" data-i18n="publications.tag.journal">Jurnal maqolasi</span>
             <h3 style="margin-top: 14px;">The Fusion of Inflation and Economic Growth: A Time Series Analysis</h3>
             <p class="publication-authors">Hakimov, H., Bakhriddinov, V., Kodirov, U., &amp; Nabieva, N.</p>
             <p class="publication-venue">Fusion: Practice and Applications, 15(2), 2024</p>
           </div>
         </div>
-        <a href="publications.html" class="btn btn-secondary" style="margin-top: 32px;">Barcha nashrlarni ko'rish</a>
+        <a href="publications.html" class="btn btn-secondary" style="margin-top: 32px;" data-i18n="home.pubs.viewAll">Barcha nashrlarni ko'rish</a>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <p class="eyebrow">Grantlar</p>
-        <h2 class="section-title">Ilmiy loyihalar</h2>
+        <p class="eyebrow" data-i18n="home.grants.eyebrow">Grantlar</p>
+        <h2 class="section-title" data-i18n="home.grants.title">Ilmiy loyihalarim</h2>
         <div class="grid grid-2" style="margin-top: 32px;">
           <div class="card">
-            <h3>Mamlakatlarga xos xatarlarni tasniflash tizimining milliy modeli</h3>
-            <p>AL-8023082021-sonli amaliy loyiha — Iqtisodiy hamkorlik va taraqqiyot tashkiloti indikatorlari asosida O'zbekiston uchun milliy model ishlab chiqish. Loyiha menejeri.</p>
+            <h3 data-i18n="home.grants.card1.title">Mamlakatlarga xos xatarlarni tasniflash tizimining milliy modeli</h3>
+            <p data-i18n="home.grants.card1.desc">AL-8023082021-sonli amaliy loyiha — Iqtisodiy hamkorlik va taraqqiyot tashkiloti indikatorlari asosida O'zbekiston uchun milliy model ishlab chiqdim. Loyiha menejeriman.</p>
             <div class="tag-list">
-              <span class="tag">Amaliy loyiha</span>
-              <span class="tag">Loyiha menejeri</span>
+              <span class="tag" data-i18n="projects.card1.tag1">Amaliy loyiha</span>
+              <span class="tag" data-i18n="projects.card1.tag2">Loyiha menejeri</span>
             </div>
           </div>
           <div class="card">
-            <h3>Mahallani ijtimoiy-iqtisodiy qo'llab-quvvatlash va rivojlantirish</h3>
-            <p>IL-21101912-sonli fundamental loyiha — mahallani ijtimoiy-iqtisodiy qo'llab-quvvatlash va rivojlanishining ilmiy-uslubiy va metodologik asoslarini takomillashtirish. Katta ilmiy xodim.</p>
+            <h3 data-i18n="home.grants.card2.title">Mahallani ijtimoiy-iqtisodiy qo'llab-quvvatlash va rivojlantirish</h3>
+            <p data-i18n="home.grants.card2.desc">IL-21101912-sonli fundamental loyiha — mahallani ijtimoiy-iqtisodiy qo'llab-quvvatlash va rivojlanishining ilmiy-uslubiy va metodologik asoslarini takomillashtirdim. Katta ilmiy xodimman.</p>
             <div class="tag-list">
-              <span class="tag">Fundamental loyiha</span>
-              <span class="tag">Katta ilmiy xodim</span>
+              <span class="tag" data-i18n="projects.card2.tag1">Fundamental loyiha</span>
+              <span class="tag" data-i18n="projects.card2.tag2">Katta ilmiy xodim</span>
             </div>
           </div>
         </div>
-        <a href="projects.html" class="btn btn-secondary" style="margin-top: 32px;">Barcha loyihalarni ko'rish</a>
+        <a href="projects.html" class="btn btn-secondary" style="margin-top: 32px;" data-i18n="home.grants.viewAll">Barcha loyihalarni ko'rish</a>
       </div>
     </section>
   </main>
@@ -133,7 +139,7 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <p>&copy; <span data-year></span> Bahriddinov Viqorjon</p>
-      <p>Toshkent, O'zbekiston</p>
+      <p data-i18n="footer.location">Toshkent, O'zbekiston</p>
     </div>
   </footer>
 

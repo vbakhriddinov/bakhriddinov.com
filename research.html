@@ -9,34 +9,40 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
-<body data-page="research">
+<body data-page="research" data-i18n-title="research.pageTitle" data-i18n-desc="research.pageDesc">
 
   <header class="site-header">
     <div class="container navbar">
-      <a href="index.html" class="brand"><span class="brand-mark">VB</span> Vikorjon A. Bakhriddinov</a>
-      <button class="nav-toggle" aria-label="Menyuni ochish" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
+      <a href="index.html" class="brand"><span class="brand-mark">VB</span><span class="brand-name">Vikorjon A. Bakhriddinov</span></a>
       <ul class="nav-menu">
-        <li><a href="index.html" data-page="home">Bosh sahifa</a></li>
-        <li><a href="about.html" data-page="about">Men haqimda</a></li>
-        <li><a href="research.html" data-page="research">Tadqiqotlar</a></li>
-        <li><a href="education.html" data-page="education">Ta'lim</a></li>
-        <li><a href="projects.html" data-page="projects">Loyihalar</a></li>
-        <li><a href="publications.html" data-page="publications">Ilmiy nashrlar</a></li>
-        <li><a href="contact.html" data-page="contact">Bog'lanish</a></li>
+        <li><a href="index.html" data-page="home" data-i18n="nav.home">Bosh sahifa</a></li>
+        <li><a href="about.html" data-page="about" data-i18n="nav.about">Men haqimda</a></li>
+        <li><a href="research.html" data-page="research" data-i18n="nav.research">Tadqiqotlar</a></li>
+        <li><a href="education.html" data-page="education" data-i18n="nav.education">Ta'lim</a></li>
+        <li><a href="projects.html" data-page="projects" data-i18n="nav.projects">Loyihalar</a></li>
+        <li><a href="publications.html" data-page="publications" data-i18n="nav.publications">Ilmiy nashrlar</a></li>
+        <li><a href="contact.html" data-page="contact" data-i18n="nav.contact">Bog'lanish</a></li>
       </ul>
+      <div class="navbar-controls">
+        <div class="lang-switch">
+          <button type="button" data-lang="uz">UZ</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+        <button class="nav-toggle" aria-label="Menyuni ochish" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
   <main>
     <section class="page-header">
       <div class="container">
-        <p class="eyebrow">Tadqiqot dasturi</p>
-        <h1 class="section-title">Tadqiqotlar</h1>
-        <p class="section-description">
-          Bahriddinov Viqorjonning tadqiqotlari O'zbekistonda makroiqtisodiy barqarorlikni ta'minlovchi
-          siyosat vositalarini, xususan inflatsiyani targetlash rejimini chuqur o'rganishga qaratilgan.
+        <p class="eyebrow" data-i18n="research.eyebrow">Tadqiqot dasturi</p>
+        <h1 class="section-title" data-i18n="research.title">Tadqiqotlarim</h1>
+        <p class="section-description" data-i18n="research.desc">
+          Tadqiqotlarim O'zbekistonda makroiqtisodiy barqarorlikni ta'minlovchi siyosat vositalarini,
+          xususan inflatsiyani targetlash rejimini chuqur o'rganishga qaratilgan.
         </p>
       </div>
     </section>
@@ -45,17 +51,17 @@
       <div class="container">
         <div class="grid grid-2">
           <div class="card">
-            <h3>PhD mavzusi</h3>
-            <p>
+            <h3 data-i18n="research.phd.title">PhD mavzusi</h3>
+            <p data-i18n="research.phd.desc">
               «O'zbekistonda inflatsiyani targetlash rejimini amalga oshirishning iqtisodiy o'sishga
               ta'sirini baholash» — Toshkent davlat iqtisodiyot universiteti.
             </p>
           </div>
           <div class="card">
-            <h3>Hozirgi tadqiqot mavzusi</h3>
-            <p>
+            <h3 data-i18n="research.current.title">Hozirgi tadqiqot mavzusi</h3>
+            <p data-i18n="research.current.desc">
               «Tashqi xatarlarning makroiqtisodiy barqarorlikka ta'sirini baholash» — davom etayotgan
-              tadqiqot yo'nalishi.
+              tadqiqot yo'nalishim.
             </p>
           </div>
         </div>
@@ -64,35 +70,35 @@
 
     <section class="section">
       <div class="container">
-        <p class="eyebrow">Yo'nalishlar</p>
-        <h2 class="section-title">Asosiy ilmiy qiziqishlar</h2>
+        <p class="eyebrow" data-i18n="research.areas.eyebrow">Yo'nalishlar</p>
+        <h2 class="section-title" data-i18n="research.areas.title">Asosiy ilmiy qiziqishlarim</h2>
         <div class="grid grid-2" style="margin-top: 32px;">
           <div class="card">
-            <h3>Makroiqtisodiy siyosat</h3>
-            <p>
+            <h3 data-i18n="research.card1.title">Makroiqtisodiy siyosat</h3>
+            <p data-i18n="research.card1.desc">
               Milliy iqtisodiyotning barqaror rivojlanishini ta'minlovchi makroiqtisodiy siyosat
-              vositalari va ularning samaradorligini tahlil qilish.
+              vositalari va ularning samaradorligini tahlil qilaman.
             </p>
           </div>
           <div class="card">
-            <h3>Inflatsiyani targetlash</h3>
-            <p>
+            <h3 data-i18n="research.card2.title">Inflatsiyani targetlash</h3>
+            <p data-i18n="research.card2.desc">
               O'zbekiston markaziy banki tomonidan qo'llanilayotgan inflatsiyani targetlash rejimining
-              iqtisodiy o'sish va aholi turmush darajasiga ta'sirini baholash.
+              iqtisodiy o'sish va aholi turmush darajasiga ta'sirini baholayman.
             </p>
           </div>
           <div class="card">
-            <h3>Monetar siyosat</h3>
-            <p>
-              Markaziy bank monetar siyosat vositalarining narxlar barqarorligi va moliyaviy barqarorlikka
-              ta'sirini o'rganish.
+            <h3 data-i18n="research.card3.title">Monetar siyosat</h3>
+            <p data-i18n="research.card3.desc">
+              Markaziy bank monetar siyosat vositalarining narxlar barqarorligi va moliyaviy
+              barqarorlikka ta'sirini o'rganaman.
             </p>
           </div>
           <div class="card">
-            <h3>Fiskal siyosat va institutsionalizm</h3>
-            <p>
+            <h3 data-i18n-html="research.card4.title">Fiskal siyosat va institutsionalizm</h3>
+            <p data-i18n="research.card4.desc">
               Fiskal siyosat choralarining institutsional asoslari, davlat byudjeti xarajatlarini
-              prognozlash va baholash usullarini takomillashtirish.
+              prognozlash va baholash usullarini takomillashtiraman.
             </p>
           </div>
         </div>
@@ -103,7 +109,7 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <p>&copy; <span data-year></span> Bahriddinov Viqorjon</p>
-      <p>Toshkent, O'zbekiston</p>
+      <p data-i18n="footer.location">Toshkent, O'zbekiston</p>
     </div>
   </footer>
 

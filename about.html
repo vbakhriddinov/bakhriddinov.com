@@ -9,86 +9,92 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
-<body data-page="about">
+<body data-page="about" data-i18n-title="about.pageTitle" data-i18n-desc="about.pageDesc">
 
   <header class="site-header">
     <div class="container navbar">
-      <a href="index.html" class="brand"><span class="brand-mark">VB</span> Vikorjon A. Bakhriddinov</a>
-      <button class="nav-toggle" aria-label="Menyuni ochish" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
+      <a href="index.html" class="brand"><span class="brand-mark">VB</span><span class="brand-name">Vikorjon A. Bakhriddinov</span></a>
       <ul class="nav-menu">
-        <li><a href="index.html" data-page="home">Bosh sahifa</a></li>
-        <li><a href="about.html" data-page="about">Men haqimda</a></li>
-        <li><a href="research.html" data-page="research">Tadqiqotlar</a></li>
-        <li><a href="education.html" data-page="education">Ta'lim</a></li>
-        <li><a href="projects.html" data-page="projects">Loyihalar</a></li>
-        <li><a href="publications.html" data-page="publications">Ilmiy nashrlar</a></li>
-        <li><a href="contact.html" data-page="contact">Bog'lanish</a></li>
+        <li><a href="index.html" data-page="home" data-i18n="nav.home">Bosh sahifa</a></li>
+        <li><a href="about.html" data-page="about" data-i18n="nav.about">Men haqimda</a></li>
+        <li><a href="research.html" data-page="research" data-i18n="nav.research">Tadqiqotlar</a></li>
+        <li><a href="education.html" data-page="education" data-i18n="nav.education">Ta'lim</a></li>
+        <li><a href="projects.html" data-page="projects" data-i18n="nav.projects">Loyihalar</a></li>
+        <li><a href="publications.html" data-page="publications" data-i18n="nav.publications">Ilmiy nashrlar</a></li>
+        <li><a href="contact.html" data-page="contact" data-i18n="nav.contact">Bog'lanish</a></li>
       </ul>
+      <div class="navbar-controls">
+        <div class="lang-switch">
+          <button type="button" data-lang="uz">UZ</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+        <button class="nav-toggle" aria-label="Menyuni ochish" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
   <main>
     <section class="page-header">
       <div class="container">
-        <p class="eyebrow">Men haqimda</p>
-        <h1 class="section-title">Tarjimai hol</h1>
+        <p class="eyebrow" data-i18n="about.eyebrow">Men haqimda</p>
+        <h1 class="section-title" data-i18n="about.title">Tarjimai hol</h1>
       </div>
     </section>
 
     <section class="section section--tight">
       <div class="container" style="max-width: 780px;">
-        <p>
-          Bahriddinov Viqorjon Akbar o'g'li (ingliz tilida — Vikorjon A. Bakhriddinov) Samarqand viloyatida
-          tug'ilgan. U bakalavriat va magistratura ta'limini, shuningdek iqtisod fanlari bo'yicha falsafa
-          doktori (PhD) ilmiy darajasini Toshkent davlat iqtisodiyot universitetida olgan.
+        <p data-i18n="about.bio1">
+          Men, Bahriddinov Viqorjon Akbar o'g'li (ingliz tilida — Vikorjon A. Bakhriddinov), Samarqand
+          viloyatida tug'ilganman. Bakalavriat va magistratura ta'limimni, shuningdek iqtisod fanlari
+          bo'yicha falsafa doktori (PhD) ilmiy darajasini Toshkent davlat iqtisodiyot universitetida
+          olganman.
         </p>
-        <p>
-          Hozirda u Toshkent davlat iqtisodiyot universiteti "Makroiqtisodiy siyosat va prognozlashtirish"
-          kafedrasida dotsent (Associate Professor) lavozimida faoliyat yuritadi. Uning ilmiy faoliyati
-          makroiqtisodiy siyosat, inflatsiyani targetlash, monetar va fiskal siyosat hamda institutsionalizm
-          yo'nalishlarini qamrab oladi.
+        <p data-i18n="about.bio2">
+          Hozirda Toshkent davlat iqtisodiyot universiteti "Makroiqtisodiy siyosat va prognozlashtirish"
+          kafedrasida dotsent (Associate Professor) lavozimida faoliyat yuritaman. Ilmiy faoliyatim
+          makroiqtisodiy siyosat, inflatsiyani targetlash, monetar va fiskal siyosat hamda
+          institutsionalizm yo'nalishlarini qamrab oladi.
         </p>
-        <p>
-          Bahriddinov Viqorjon bir qator xalqaro va milliy ilmiy loyihalarda ishtirok etgan, jumladan
-          amaliy loyihada loyiha menejeri va fundamental loyihada katta ilmiy xodim sifatida faoliyat
-          yuritgan.
+        <p data-i18n="about.bio3">
+          Bir qator xalqaro va milliy ilmiy loyihalarda ishtirok etganman, jumladan amaliy loyihada
+          loyiha menejeri va fundamental loyihada katta ilmiy xodim sifatida faoliyat yuritganman.
         </p>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <p class="eyebrow">Faoliyat</p>
-        <h2 class="section-title">Ish va ilmiy faoliyat</h2>
+        <p class="eyebrow" data-i18n="about.timeline.eyebrow">Faoliyat</p>
+        <h2 class="section-title" data-i18n-html="about.timeline.title">Ish va ilmiy faoliyatim</h2>
         <div class="timeline" style="margin-top: 32px;">
           <div class="timeline-item">
-            <p class="timeline-period">Hozirgi</p>
-            <h3>Dotsent (Associate Professor)</h3>
-            <p class="timeline-org">Makroiqtisodiy siyosat va prognozlashtirish kafedrasi, Toshkent davlat iqtisodiyot universiteti</p>
-            <p>
-              Bakalavriat va magistratura bosqichlarida makroiqtisodiyot yo'nalishidagi fanlarni o'qitadi
-              va makroiqtisodiy siyosat bo'yicha tadqiqotlar olib boradi.
+            <p class="timeline-period" data-i18n="about.item1.period">Hozirgi</p>
+            <h3 data-i18n="about.item1.title">Dotsent (Associate Professor)</h3>
+            <p class="timeline-org" data-i18n="about.item1.org">Makroiqtisodiy siyosat va prognozlashtirish kafedrasi, Toshkent davlat iqtisodiyot universiteti</p>
+            <p data-i18n="about.item1.desc">
+              Bakalavriat va magistratura bosqichlarida makroiqtisodiyot yo'nalishidagi fanlarni
+              o'qitaman va makroiqtisodiy siyosat bo'yicha tadqiqotlar olib boraman.
             </p>
           </div>
           <div class="timeline-item">
-            <p class="timeline-period">Loyiha menejeri</p>
-            <h3>AL-8023082021-sonli amaliy loyiha</h3>
-            <p class="timeline-org">Toshkent davlat iqtisodiyot universiteti</p>
-            <p>
+            <p class="timeline-period" data-i18n="about.item2.period">Loyiha menejeri</p>
+            <h3 data-i18n="about.item2.title">AL-8023082021-sonli amaliy loyiha</h3>
+            <p class="timeline-org" data-i18n="about.item2.org">Toshkent davlat iqtisodiyot universiteti</p>
+            <p data-i18n="about.item2.desc">
               Iqtisodiy hamkorlik va taraqqiyot tashkiloti indikatorlari asosida mamlakatlarga xos
               xatarlarni tasniflash tizimidagi o'rnini baholashning O'zbekiston uchun milliy modelini
-              ishlab chiqish.
+              ishlab chiqdim.
             </p>
           </div>
           <div class="timeline-item">
-            <p class="timeline-period">Katta ilmiy xodim</p>
-            <h3>IL-21101912-sonli fundamental loyiha</h3>
-            <p class="timeline-org">Toshkent davlat iqtisodiyot universiteti</p>
-            <p>
+            <p class="timeline-period" data-i18n="about.item3.period">Katta ilmiy xodim</p>
+            <h3 data-i18n="about.item3.title">IL-21101912-sonli fundamental loyiha</h3>
+            <p class="timeline-org" data-i18n="about.item3.org">Toshkent davlat iqtisodiyot universiteti</p>
+            <p data-i18n="about.item3.desc">
               Mahallani ijtimoiy-iqtisodiy qo'llab-quvvatlash va rivojlanishining ilmiy-uslubiy va
-              metodologik asoslarini takomillashtirish.
+              metodologik asoslarini takomillashtirdim.
             </p>
           </div>
         </div>
@@ -99,7 +105,7 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <p>&copy; <span data-year></span> Bahriddinov Viqorjon</p>
-      <p>Toshkent, O'zbekiston</p>
+      <p data-i18n="footer.location">Toshkent, O'zbekiston</p>
     </div>
   </footer>
 

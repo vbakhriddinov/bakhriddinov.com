@@ -9,33 +9,39 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
-<body data-page="projects">
+<body data-page="projects" data-i18n-title="projects.pageTitle" data-i18n-desc="projects.pageDesc">
 
   <header class="site-header">
     <div class="container navbar">
-      <a href="index.html" class="brand"><span class="brand-mark">VB</span> Vikorjon A. Bakhriddinov</a>
-      <button class="nav-toggle" aria-label="Menyuni ochish" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
+      <a href="index.html" class="brand"><span class="brand-mark">VB</span><span class="brand-name">Vikorjon A. Bakhriddinov</span></a>
       <ul class="nav-menu">
-        <li><a href="index.html" data-page="home">Bosh sahifa</a></li>
-        <li><a href="about.html" data-page="about">Men haqimda</a></li>
-        <li><a href="research.html" data-page="research">Tadqiqotlar</a></li>
-        <li><a href="education.html" data-page="education">Ta'lim</a></li>
-        <li><a href="projects.html" data-page="projects">Loyihalar</a></li>
-        <li><a href="publications.html" data-page="publications">Ilmiy nashrlar</a></li>
-        <li><a href="contact.html" data-page="contact">Bog'lanish</a></li>
+        <li><a href="index.html" data-page="home" data-i18n="nav.home">Bosh sahifa</a></li>
+        <li><a href="about.html" data-page="about" data-i18n="nav.about">Men haqimda</a></li>
+        <li><a href="research.html" data-page="research" data-i18n="nav.research">Tadqiqotlar</a></li>
+        <li><a href="education.html" data-page="education" data-i18n="nav.education">Ta'lim</a></li>
+        <li><a href="projects.html" data-page="projects" data-i18n="nav.projects">Loyihalar</a></li>
+        <li><a href="publications.html" data-page="publications" data-i18n="nav.publications">Ilmiy nashrlar</a></li>
+        <li><a href="contact.html" data-page="contact" data-i18n="nav.contact">Bog'lanish</a></li>
       </ul>
+      <div class="navbar-controls">
+        <div class="lang-switch">
+          <button type="button" data-lang="uz">UZ</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+        <button class="nav-toggle" aria-label="Menyuni ochish" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
   <main>
     <section class="page-header">
       <div class="container">
-        <p class="eyebrow">Ilmiy faoliyat</p>
-        <h1 class="section-title">Loyihalar va grantlar</h1>
-        <p class="section-description">
-          Bahriddinov Viqorjon ishtirok etgan amaliy va fundamental ilmiy loyihalar.
+        <p class="eyebrow" data-i18n="projects.eyebrow">Ilmiy faoliyat</p>
+        <h1 class="section-title" data-i18n-html="projects.title">Loyihalar va grantlar</h1>
+        <p class="section-description" data-i18n="projects.desc">
+          Ishtirok etgan amaliy va fundamental ilmiy loyihalarim.
         </p>
       </div>
     </section>
@@ -45,32 +51,32 @@
         <div class="grid grid-2">
           <div class="card">
             <div style="display:flex; justify-content: space-between; align-items: flex-start; gap: 12px;">
-              <h3>Mamlakatlarga xos xatarlarni tasniflash tizimining milliy modeli</h3>
+              <h3 data-i18n="projects.card1.title">Mamlakatlarga xos xatarlarni tasniflash tizimining milliy modeli</h3>
               <span class="badge badge-completed">AL-8023082021</span>
             </div>
-            <p>
+            <p data-i18n="projects.card1.desc">
               Iqtisodiy hamkorlik va taraqqiyot tashkiloti (OECD) indikatorlari asosida "Mamlakatlarga
-              xos xatarlarni tasniflash tizimi"dagi O'zbekistonning o'rnini baholashning milliy modelini
-              ishlab chiqishga qaratilgan amaliy loyiha.
+              xos xatarlarni tasniflash tizimi"dagi O'zbekistonning o'rnini baholovchi milliy modelni
+              ishlab chiqdim.
             </p>
             <div class="tag-list">
-              <span class="tag">Amaliy loyiha</span>
-              <span class="tag">Loyiha menejeri</span>
+              <span class="tag" data-i18n="projects.card1.tag1">Amaliy loyiha</span>
+              <span class="tag" data-i18n="projects.card1.tag2">Loyiha menejeri</span>
             </div>
           </div>
 
           <div class="card">
             <div style="display:flex; justify-content: space-between; align-items: flex-start; gap: 12px;">
-              <h3>Mahallani ijtimoiy-iqtisodiy qo'llab-quvvatlash va rivojlantirish</h3>
+              <h3 data-i18n="projects.card2.title">Mahallani ijtimoiy-iqtisodiy qo'llab-quvvatlash va rivojlantirish</h3>
               <span class="badge badge-completed">IL-21101912</span>
             </div>
-            <p>
+            <p data-i18n="projects.card2.desc">
               Mahallani ijtimoiy-iqtisodiy qo'llab-quvvatlash va rivojlanishining ilmiy-uslubiy va
-              metodologik asoslarini takomillashtirishga qaratilgan fundamental loyiha.
+              metodologik asoslarini takomillashtirdim.
             </p>
             <div class="tag-list">
-              <span class="tag">Fundamental loyiha</span>
-              <span class="tag">Katta ilmiy xodim</span>
+              <span class="tag" data-i18n="projects.card2.tag1">Fundamental loyiha</span>
+              <span class="tag" data-i18n="projects.card2.tag2">Katta ilmiy xodim</span>
             </div>
           </div>
         </div>
@@ -81,7 +87,7 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <p>&copy; <span data-year></span> Bahriddinov Viqorjon</p>
-      <p>Toshkent, O'zbekiston</p>
+      <p data-i18n="footer.location">Toshkent, O'zbekiston</p>
     </div>
   </footer>
 
