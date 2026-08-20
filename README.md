@@ -16,12 +16,14 @@ Brauzerda: http://localhost:3000
 index.html            Bosh sahifa (hero + bio + ma'lumotlar)
 teaching.html         Dars berish (o'qitiladigan fanlar)
 publications.html     Ilmiy nashrlar (dinamik + ORCID avto-yangilash)
+projects.html         Ilmiy loyihalar va grantlar (dinamik)
 events.html           Tadbirlar va xalqaro hamkorlik (dinamik)
 office-hours.html     Qabul vaqtlari + uchrashuv so'rovi shakli
 assets/
   css/style.css       Barcha stillar (krem/navy/oltin mavzu)
-  js/script.js        Tarjimalar, menyu, nashrlar, tadbirlar, shakl
+  js/script.js        Tarjimalar, menyu, nashrlar, loyihalar, tadbirlar, shakl
   js/publications-data.js   Nashrlar ro'yxati (QO'LDA TAHRIRLANADI)
+  js/projects-data.js       Ilmiy loyihalar ro'yxati (QO'LDA TAHRIRLANADI)
   js/events-data.js         Tadbirlar ro'yxati (QO'LDA TAHRIRLANADI)
   images/profile.jpg  Profil rasmi (kvadrat, ~600x600 tavsiya etiladi)
 ```
@@ -45,9 +47,14 @@ assets/
 
 **MUHIM:** havola har doim `{ label: "...", url: "https://..." }` ko'rinishida bo'lishi shart. Yalang'och URL yozilsa, butun ro'yxat ochilmay qoladi.
 
-## Yangi tadbir qo'shish
+## Yangi loyiha yoki tadbir qo'shish
 
-`assets/js/events-data.js` faylida — fayl boshida to'liq namuna berilgan. Har bir maydon ikki tilda: `{ uz: "...", en: "..." }`.
+Ikkalasi ham bir xil tuzilishda, alohida fayllarda:
+
+- **Ilmiy loyihalar va grantlar** → `assets/js/projects-data.js`
+- **Konferensiya, seminar, xalqaro hamkorlik** → `assets/js/events-data.js`
+
+Har bir fayl boshida to'liq namuna berilgan. Maydonlar ikki tilda: `{ uz: "...", en: "..." }`.
 
 ## ORCID avto-yangilash
 

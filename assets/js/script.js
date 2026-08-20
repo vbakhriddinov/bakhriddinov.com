@@ -8,6 +8,7 @@ var translations = {
   "nav.bio": { uz: "Men haqimda", en: "Bio" },
   "nav.teaching": { uz: "Dars berish", en: "Teaching" },
   "nav.publications": { uz: "Ilmiy nashrlar", en: "Publications" },
+  "nav.projects": { uz: "Ilmiy loyihalar", en: "Research Projects" },
   "nav.events": { uz: "Tadbirlar", en: "Events" },
   "nav.officeHours": { uz: "Qabul vaqtlari", en: "Office Hours" },
 
@@ -140,6 +141,26 @@ var translations = {
   "publications.tag.chapter": { uz: "Kitob bo'limi", en: "Book Chapter" },
   "publications.tag.other": { uz: "Boshqa", en: "Other" },
 
+  // ---- Research projects ----
+  "projects.pageTitle": {
+    uz: "Ilmiy loyihalar | Viqorjon Bahriddinov",
+    en: "Research Projects | Vikorjon A. Bakhriddinov",
+  },
+  "projects.pageDesc": {
+    uz: "Viqorjon Bahriddinov ishtirokidagi ilmiy loyihalar va grantlar.",
+    en: "Research projects and grants involving Vikorjon A. Bakhriddinov.",
+  },
+  "projects.eyebrow": { uz: "Ilmiy faoliyat", en: "Research Activity" },
+  "projects.title": { uz: "Ilmiy loyihalar", en: "Research Projects" },
+  "projects.lead": {
+    uz: "Ishtirok etgan amaliy va fundamental ilmiy loyihalarim hamda grantlarim.",
+    en: "The applied and fundamental research projects and grants I have taken part in.",
+  },
+  "projects.empty": {
+    uz: "Hozircha loyihalar qo'shilmagan.",
+    en: "No projects have been added yet.",
+  },
+
   // ---- Events ----
   "events.pageTitle": {
     uz: "Tadbirlar | Viqorjon Bahriddinov",
@@ -152,8 +173,8 @@ var translations = {
   "events.eyebrow": { uz: "Tadbirlar va hamkorlik", en: "Events & Collaboration" },
   "events.title": { uz: "Tadbirlar", en: "Events" },
   "events.lead": {
-    uz: "Ilmiy loyihalar, konferensiyalar, seminarlar va xalqaro hamkorlik doirasidagi faoliyatim.",
-    en: "My research projects, conferences, seminars, and international cooperation activities.",
+    uz: "Konferensiyalar, seminarlar, uchrashuvlar va xalqaro hamkorlik doirasidagi faoliyatim.",
+    en: "Conferences, seminars, meetings, and international cooperation activities.",
   },
   "events.empty": {
     uz: "Hozircha tadbirlar qo'shilmagan.",
@@ -445,23 +466,38 @@ function applyPublicationFilter() {
 }
 
 // ==========================================================================
-// Events (events-data.js)
+// Entry lists — events (events-data.js) and projects (projects-data.js)
 // ==========================================================================
 
 function renderEvents() {
-  var list = document.getElementById("events-list");
+  renderEntryList(
+    "events-list",
+    typeof siteEvents !== "undefined" ? siteEvents : [],
+    "events.empty"
+  );
+}
+
+function renderProjects() {
+  renderEntryList(
+    "projects-list",
+    typeof siteProjects !== "undefined" ? siteProjects : [],
+    "projects.empty"
+  );
+}
+
+function renderEntryList(containerId, items, emptyKey) {
+  var list = document.getElementById(containerId);
   if (!list) return;
 
   var lang = window.__currentLang || "uz";
-  var events = typeof siteEvents !== "undefined" ? siteEvents : [];
 
-  if (events.length === 0) {
+  if (items.length === 0) {
     list.innerHTML =
-      '<p class="form-note">' + translations["events.empty"][lang] + "</p>";
+      '<p class="form-note">' + translations[emptyKey][lang] + "</p>";
     return;
   }
 
-  list.innerHTML = events
+  list.innerHTML = items
     .map(function (e) {
       var linkHtml = "";
       if (e.link && e.link.url) {
@@ -616,4 +652,5 @@ function applyLanguage(lang) {
 
   if (document.getElementById("publications-list")) renderPublications();
   if (document.getElementById("events-list")) renderEvents();
+  if (document.getElementById("projects-list")) renderProjects();
 }
