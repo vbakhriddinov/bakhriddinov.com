@@ -1,6 +1,6 @@
 # bakhriddinov.uz — shaxsiy akademik veb-sayt
 
-Vikorjon A. Bakhriddinov (Bahriddinov Viqorjon) uchun sof HTML/CSS/JavaScript asosidagi ikki tilli (UZ/EN) shaxsiy akademik sayt. Hech qanday build jarayoni yo'q — fayllarni istalgan statik hostingga yuklash kifoya.
+Viqorjon Bahriddinov (Vikorjon A. Bakhriddinov) uchun sof HTML/CSS/JavaScript asosidagi **minimalist**, ikki tilli (UZ/EN) sayt. Build jarayoni yo'q — fayllarni istalgan statik hostingga yuklash kifoya.
 
 ## Ishga tushirish
 
@@ -8,30 +8,27 @@ Vikorjon A. Bakhriddinov (Bahriddinov Viqorjon) uchun sof HTML/CSS/JavaScript as
 npx http-server -p 3000 -c-1
 ```
 
-So'ng brauzerda: http://localhost:3000
-
-(Yoki VS Code "Live Server" kengaytmasi, yoki `python -m http.server 3000`.)
+Brauzerda: http://localhost:3000
 
 ## Tuzilishi
 
 ```
-index.html            Bosh sahifa
-about.html            Men haqimda
-research.html         Tadqiqotlar
-education.html        Ta'lim
-projects.html         Loyihalar va grantlar
-publications.html     Ilmiy nashrlar (dinamik ro'yxat)
-contact.html          Bog'lanish
+index.html            Bosh sahifa (hero + bio + ma'lumotlar)
+teaching.html         Dars berish (o'qitiladigan fanlar)
+publications.html     Ilmiy nashrlar (dinamik + ORCID avto-yangilash)
+events.html           Tadbirlar va xalqaro hamkorlik (dinamik)
+office-hours.html     Qabul vaqtlari + uchrashuv so'rovi shakli
 assets/
-  css/style.css       Barcha stillar (yorug'/qorong'i mavzu o'zgaruvchilari)
-  js/script.js        Til almashtirish, mavzu, menyu, ORCID avto-yangilash
+  css/style.css       Barcha stillar (krem/navy/oltin mavzu)
+  js/script.js        Tarjimalar, menyu, nashrlar, tadbirlar, shakl
   js/publications-data.js   Nashrlar ro'yxati (QO'LDA TAHRIRLANADI)
-  images/profile.jpg  Profil rasmi
+  js/events-data.js         Tadbirlar ro'yxati (QO'LDA TAHRIRLANADI)
+  images/profile.jpg  Profil rasmi (kvadrat, ~600x600 tavsiya etiladi)
 ```
 
-## Yangi maqola qo'shish (qo'lda)
+## Yangi maqola qo'shish
 
-`assets/js/publications-data.js` faylini oching va ro'yxat boshiga yangi obyekt qo'shing:
+`assets/js/publications-data.js` faylini oching, ro'yxat **boshiga** qo'shing:
 
 ```js
 {
@@ -39,33 +36,37 @@ assets/
   authors: "Bakhriddinov, V.",
   venue: "Jurnal nomi, jild(son), sahifalar",
   year: 2026,
-  type: "journal",            // "journal" | "chapter" | "other"
+  type: "journal",     // "journal" | "chapter" | "other"
   links: [
-    { label: "PDF", url: "https://..." },
     { label: "DOI", url: "https://doi.org/..." }
-  ]
+  ],
 },
 ```
 
-Havola yorlig'ini ikki tilda berish ham mumkin: `label: { uz: "Maqola", en: "Article" }`.
+**MUHIM:** havola har doim `{ label: "...", url: "https://..." }` ko'rinishida bo'lishi shart. Yalang'och URL yozilsa, butun ro'yxat ochilmay qoladi.
+
+## Yangi tadbir qo'shish
+
+`assets/js/events-data.js` faylida — fayl boshida to'liq namuna berilgan. Har bir maydon ikki tilda: `{ uz: "...", en: "..." }`.
 
 ## ORCID avto-yangilash
 
-`publications.html` ochilganda sayt ORCID ochiq API'sidan (`pub.orcid.org`) profil ishlarini tortadi va qo'lda kiritilgan ro'yxatda yo'q yangi nashrlarni **ORCID** belgisi bilan avtomatik qo'shadi. Sarlavhasi mos keladigan ishlar takrorlanmaydi (qo'lda kiritilgan yozuv ustuvor). Internet bo'lmasa, qo'lda kiritilgan ro'yxat ko'rsatilaveradi.
+Nashrlar sahifasi ochilganda ORCID ochiq API'sidan (`pub.orcid.org`) yangi ishlar tortiladi va qo'lda ro'yxatda yo'q bo'lganlari **ORCID** belgisi bilan qo'shiladi. ORCID ID `script.js` dagi `ORCID_ID` o'zgaruvchisida.
 
-ORCID ID `assets/js/script.js` faylida `ORCID_ID` o'zgaruvchisida saqlanadi.
+## Matnlarni tahrirlash
 
-## Til va mavzu
+Barcha matnlar `assets/js/script.js` dagi `translations` lug'atida (ikki tilda). HTML'dagi emas, shu lug'atdagi qiymatni o'zgartiring.
 
-- **UZ/EN** tugmalari navbar'da; barcha matnlar `script.js` dagi `translations` lug'atida. Yangi matn qo'shsangiz, HTML'da `data-i18n="kalit"` atributini qo'ying va lug'atga `{ uz, en }` juftligini yozing.
-- **Tun/kun** tugmasi navbar'da; yorug' rejim standart, tanlov `localStorage`da saqlanadi. Ranglar `style.css` boshidagi `:root` (yorug') va `[data-theme="dark"]` (qorong'i) bloklarida.
+Ism-sharif `brand`, `hero.name` kalitlarida:
+- UZ: **Viqorjon Bahriddinov**
+- EN: **Vikorjon A. Bakhriddinov**
 
-## Kontaktlar va boshqa ma'lumotlar
+## Dizayn
 
-- Aloqa ma'lumotlari va ijtimoiy profillar: `contact.html`
-- Bio, loyihalar, ta'lim: tegishli HTML fayllarda va `script.js` tarjimalar lug'atida
-- Profil rasmi: `assets/images/profile.jpg` ni almashtiring (600×600 tavsiya etiladi)
+- Krem fon (#f7f5f0), to'q ko'k (#0f1d32), oltin (#b8923f) aksent
+- Sarlavhalar: Cormorant Garamond; matn: Inter
+- Ranglar `style.css` boshidagi `:root` blokida
 
 ## Hostingga joylash
 
-Barcha fayllarni (assets papkasi bilan birga) istalgan statik hostingga yuklang: GitHub Pages, Netlify, Vercel, yoki oddiy cPanel/FTP hosting. `bakhriddinov.uz` domenini hostingga bog'lash provayder sozlamalarida amalga oshiriladi.
+Barcha fayllarni (assets papkasi bilan) statik hostingga yuklang: GitHub Pages, Netlify, Vercel yoki cPanel/FTP.

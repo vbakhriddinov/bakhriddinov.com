@@ -1,235 +1,136 @@
 // ==========================================================================
-// Academic personal website — shared script
+// Vikorjon A. Bakhriddinov — shared script (i18n, publications, events, form)
 // ==========================================================================
 
 var translations = {
-  "nav.home": { uz: "Bosh sahifa", en: "Home" },
-  "nav.about": { uz: "Men haqimda", en: "About" },
-  "nav.research": { uz: "Tadqiqotlar", en: "Research" },
-  "nav.education": { uz: "Ta'lim", en: "Education" },
-  "nav.projects": { uz: "Loyihalar", en: "Projects" },
+  brand: { uz: "Viqorjon Bahriddinov", en: "Vikorjon A. Bakhriddinov" },
+
+  "nav.bio": { uz: "Men haqimda", en: "Bio" },
+  "nav.teaching": { uz: "Dars berish", en: "Teaching" },
   "nav.publications": { uz: "Ilmiy nashrlar", en: "Publications" },
-  "nav.contact": { uz: "Bog'lanish", en: "Contact" },
-  "nav.post": { uz: "Munosabat", en: "Post" },
+  "nav.events": { uz: "Tadbirlar", en: "Events" },
+  "nav.officeHours": { uz: "Qabul vaqtlari", en: "Office Hours" },
 
-  "footer.location": { uz: " Toshkent davlat iqtisodiyot universiteti, Toshkent, O'zbekiston", en: "Tashkent State University of Economics, Tashkent, Uzbekistan" },
-
-  // ---- Home page ----
+  // ---- Home ----
   "home.pageTitle": {
-    uz: "Vikorjon Bakhriddinov | Iqtisod fanlari bo'yicha PhD, dotsent",
-    en: "Vikorjon Bakhriddinov | PhD in Economics, Associate Professor",
+    uz: "Viqorjon Bahriddinov | Iqtisod fanlari bo'yicha PhD, dotsent",
+    en: "Vikorjon A. Bakhriddinov | PhD in Economics, Associate Professor",
   },
   "home.pageDesc": {
-    uz: "Bahriddinov Viqorjon — Toshkent davlat iqtisodiyot universiteti dotsenti, makroiqtisodiy siyosat va inflatsiyani targetlash bo'yicha tadqiqotchi.",
-    en: "Vikorjon Bakhriddinov — Associate Professor at Tashkent State University of Economics, researching macroeconomic policy and inflation targeting.",
+    uz: "Viqorjon Bahriddinov — Toshkent davlat iqtisodiyot universiteti dotsenti, makroiqtisodiy siyosat va inflatsiyani targetlash bo'yicha tadqiqotchi.",
+    en: "Vikorjon A. Bakhriddinov — Associate Professor at Tashkent State University of Economics, researching macroeconomic policy and inflation targeting.",
   },
-  "home.hero.tagline": {
-    uz: "Makroiqtisodiy siyosat &middot; Inflatsiyani targetlash &middot; Monetar va fiskal siyosat &middot; Institutlar",
-    en: "Macroeconomic Policy &middot; Inflation Targeting &middot; Monetary &amp; Fiscal Policy &middot; Institutions",
+  "hero.eyebrow": {
+    uz: "Tadqiqotchi · O'qituvchi · Data analitik",
+    en: "Researcher · Educator · Data Analyst",
   },
-  "home.hero.name": {
-    uz: "Bahriddinov Viqorjon",
-    en: "Vikorjon Bakhriddinov",
-  },
-  "home.hero.title": {
+  "hero.name": { uz: "Viqorjon Bahriddinov", en: "Vikorjon A. Bakhriddinov" },
+  "hero.subtitle": {
     uz: "Iqtisod fanlari bo'yicha PhD, dotsent",
-    en: "PhD in Economics, Associate Professor",
+    en: "PhD in Economics & Associate Professor",
   },
-  "home.hero.institution": {
-    uz: "Toshkent davlat iqtisodiyot universiteti, Makroiqtisodiy siyosat va prognozlashtirish kafedrasi",
-    en: "Department of Macroeconomic Policy and Forecasting, Tashkent State University of Economics",
+  "hero.areas": {
+    uz: "Makroiqtisodiy siyosat, monetar va fiskal siyosat, inflatsiyani targetlash hamda tashqi xatarlarning milliy iqtisodiyotga ta'siri.",
+    en: "Macroeconomic policy, monetary and fiscal policy, inflation targeting, and the impact of external risks on the national economy.",
   },
-  "home.hero.bio": {
-    uz: "Men, Bahriddinov Viqorjon, makroiqtisodiy siyosat va makroiqtisodiy barqarorlik masalalari bo‘yicha iqtisodchi, tadqiqotchi va oliy ta’lim o‘qituvchisiman. Ilmiy qiziqishlarim fiskal va monetar siyosat, iqtisodiy o‘sish, inflyatsiya hamda tashqi va ichki xatarlarning milliy iqtisodiyotga ta’sirini baholash yo‘nalishlarini qamrab oladi. Bakalavriat, magistratura va PhD bosqichlarini Toshkent davlat iqtisodiyot universitetida tamomlaganman. Ayni paytda shu universitetda ilmiy-tadqiqot va pedagogik faoliyat olib boraman.",
-    en: "I am Vikorjon Bakhriddinov, an economist, researcher, and university lecturer specialising in macroeconomic policy and macroeconomic stability. My research interests cover fiscal and monetary policy, economic growth, inflation, and the assessment of external and domestic risks affecting the national economy. I completed my bachelor’s, master’s, and PhD studies at Tashkent State University of Economics, where I currently conduct research and teach.",
-  },
-  "home.hero.viewPublications": { uz: "Nashrlarni ko'rish", en: "View Publications" },
-  "home.hero.getInTouch": { uz: "Bog'lanish", en: "Get in Touch" },
+  "hero.ctaPubs": { uz: "Nashrlarim", en: "My Publications" },
+  "hero.ctaContact": { uz: "Bog'lanish", en: "Get in Touch" },
 
-  "home.interests.eyebrow": { uz: "Tadqiqot yo'nalishi", en: "Research Focus" },
-  "home.interests.title": { uz: "Asosiy ilmiy yo'nalishlar", en: "Main Research Interests" },
-  "home.interests.card1.title": { uz: "Makroiqtisodiy siyosat", en: "Macroeconomic Policy" },
-  "home.interests.card1.desc": {
-    uz: "Milliy iqtisodiyot barqarorligini ta'minlovchi makroiqtisodiy siyosat vositalarini tahlil qilaman.",
-    en: "I analyze macroeconomic policy tools that help ensure national economic stability.",
+  "bio.label": { uz: "Kasbiy faoliyat", en: "Professional Background" },
+  "bio.heading": { uz: "Men haqimda", en: "About Me" },
+  "bio.p1": {
+    uz: "Men, Viqorjon Bahriddinov, makroiqtisodiy siyosat va makroiqtisodiy barqarorlik masalalari bo'yicha iqtisodchi, tadqiqotchi va oliy ta'lim o'qituvchisiman. Bakalavriat, magistratura va PhD bosqichlarini Toshkent davlat iqtisodiyot universitetida tamomlaganman.",
+    en: "I am Vikorjon A. Bakhriddinov, an economist, researcher, and university lecturer specialising in macroeconomic policy and macroeconomic stability. I completed my bachelor's, master's, and PhD studies at Tashkent State University of Economics.",
   },
-  "home.interests.card2.title": { uz: "Inflatsiyani targetlash", en: "Inflation Targeting" },
-  "home.interests.card2.desc": {
-    uz: "O'zbekistonda inflatsiyani targetlash rejimining iqtisodiy o'sish va aholi turmush darajasiga ta'sirini baholayman.",
-    en: "I evaluate the impact of Uzbekistan's inflation targeting regime on economic growth and living standards.",
-  },
-  "home.interests.card3.title": { uz: "Monetar va fiskal siyosat", en: "Monetary &amp; Fiscal Policy" },
-  "home.interests.card3.desc": {
-    uz: "Monetar va fiskal siyosat choralarining institutsional asoslari va samaradorligini o'rganaman.",
-    en: "I study the institutional foundations and effectiveness of monetary and fiscal policy measures.",
+  "bio.p2": {
+    uz: "Ilmiy qiziqishlarim fiskal va monetar siyosat, iqtisodiy o'sish, inflatsiya hamda tashqi va ichki xatarlarning milliy iqtisodiyotga ta'sirini baholash yo'nalishlarini qamrab oladi. Ayni paytda Toshkent davlat iqtisodiyot universitetida ilmiy-tadqiqot va pedagogik faoliyat olib boraman.",
+    en: "My research interests cover fiscal and monetary policy, economic growth, inflation, and the assessment of external and domestic risks affecting the national economy. I currently conduct research and teach at Tashkent State University of Economics.",
   },
 
-  "home.pubs.eyebrow": { uz: "So'nggi ishlar", en: "Recent Work" },
-  "home.pubs.title": { uz: "So'nggi nashrlar", en: "Latest Publications" },
-  "home.pubs.viewAll": { uz: "Barcha nashrlarni ko'rish", en: "View All Publications" },
+  "cred.heading": { uz: "Ma'lumotlar", en: "Credentials" },
+  "cred.item1": {
+    uz: "Iqtisod fanlari bo'yicha PhD — Toshkent davlat iqtisodiyot universiteti",
+    en: "PhD in Economics — Tashkent State University of Economics",
+  },
+  "cred.item2": {
+    uz: "Dotsent — Makroiqtisodiy siyosat va prognozlashtirish kafedrasi",
+    en: "Associate Professor — Department of Macroeconomic Policy and Forecasting",
+  },
+  "cred.item3": {
+    uz: "Tadqiqot: makroiqtisodiy siyosat va inflatsiyani targetlash",
+    en: "Research: Macroeconomic Policy and Inflation Targeting",
+  },
+  "cred.contactLabel": { uz: "To'g'ridan-to'g'ri aloqa", en: "Direct Contact" },
+  "cred.profilesLabel": { uz: "Ilmiy profillar", en: "Academic Profiles" },
 
-  "home.grants.eyebrow": { uz: "Grantlar", en: "Grants" },
-  "home.grants.title": { uz: "Ilmiy loyihalar", en: "Research Projects" },
-  "home.grants.card1.title": {
-    uz: "Mamlakatlarga xos xatarlarni tasniflash tizimining milliy modeli",
-    en: "National Model for the Country Risk Classification System",
+  // ---- Teaching ----
+  "teaching.pageTitle": {
+    uz: "Dars berish | Viqorjon Bahriddinov",
+    en: "Teaching | Vikorjon A. Bakhriddinov",
   },
-  "home.grants.card1.desc": {
-    uz: "AL-8023082021-sonli amaliy loyiha — Iqtisodiy hamkorlik va taraqqiyot tashkiloti indikatorlari asosida O'zbekiston uchun milliy model ishlab chiqdim. Loyiha menejeriman.",
-    en: "Applied project No. AL-8023082021 — I developed a national model for Uzbekistan based on OECD indicators. I serve as project manager.",
+  "teaching.pageDesc": {
+    uz: "Viqorjon Bahriddinov o'qitadigan fanlar — Toshkent davlat iqtisodiyot universiteti.",
+    en: "Courses taught by Vikorjon A. Bakhriddinov at Tashkent State University of Economics.",
   },
-  "home.grants.card2.title": {
-    uz: "Mahallani ijtimoiy-iqtisodiy qo'llab-quvvatlash va rivojlantirish",
-    en: "Socio-Economic Support and Development of the Mahalla",
+  "teaching.eyebrow": { uz: "Ta'lim va kurslar", en: "Instruction & Courses" },
+  "teaching.title": { uz: "Dars berish", en: "Teaching" },
+  "teaching.lead": {
+    uz: "Quyida hozirda o'qitayotgan fanlarim keltirilgan. Kursga yozilish bo'yicha ma'lumotni universitetning ro'yxatga olish tizimidan olishingiz mumkin. Fan mazmuni yoki talablar haqida savollaringiz bo'lsa, bemalol murojaat qiling.",
+    en: "Below is a summary of the courses I currently teach. For enrollment details, please refer to the university's registration system. If you have questions about course content or prerequisites, feel free to contact me.",
   },
-  "home.grants.card2.desc": {
-    uz: "IL-21101912-sonli fundamental loyiha — mahallani ijtimoiy-iqtisodiy qo'llab-quvvatlash va rivojlanishining ilmiy-uslubiy va metodologik asoslarini takomillashtirdim. Katta ilmiy xodimman.",
-    en: "Fundamental project No. IL-21101912 — I improved the scientific and methodological foundations for the socio-economic support and development of the mahalla. I serve as senior researcher.",
+  "teaching.org": {
+    uz: "Toshkent davlat iqtisodiyot universiteti",
+    en: "Tashkent State University of Economics",
   },
-  "home.grants.viewAll": { uz: "Barcha loyihalarni ko'rish", en: "View All Projects" },
-
-  // ---- About page ----
-  "about.pageTitle": {
-    uz: "Men haqimda | Vikorjon Bakhriddinov",
-    en: "About Me | Vikorjon Bakhriddinov",
+  "teaching.c1.title": { uz: "Institutsional iqtisodiyot", en: "Institutional Economics" },
+  "teaching.c1.term": {
+    uz: "Semestr: Kuzgi · Bakalavriat",
+    en: "Term: Fall · Undergraduate",
   },
-  "about.pageDesc": {
-    uz: "Bahriddinov Viqorjon haqida — tarjimai hol va ish faoliyati.",
-    en: "About Vikorjon Bakhriddinov — biography and professional experience.",
+  "teaching.c1.desc": {
+    uz: "Bakalavriat bosqichi talabalari uchun fan. Institutlarning iqtisodiy jarayonlarga ta'siri, transaksion xarajatlar, mulk huquqlari va institutsional o'zgarishlar nazariyasi o'rganiladi.",
+    en: "A course for undergraduate students covering the impact of institutions on economic processes, transaction costs, property rights, and the theory of institutional change.",
   },
-  "about.eyebrow": { uz: "Men haqimda", en: "About Me" },
-  "about.title": { uz: "Tarjimai hol", en: "Biography" },
-  "about.bio1": {
-    uz: "Men, Bahriddinov Viqorjon Akbar o'g'li, O'zbekiston Respublikasi, Samarqand viloyatida tug'ilganman. Bakalavriat va magistratura ta'limimni, shuningdek iqtisod fanlari bo'yicha falsafa doktori (PhD) ilmiy darajasini Toshkent davlat iqtisodiyot universitetida olganman.",
-    en: "I, Vikorjon A. Bakhriddinov, was born in the Samarkand region, Uzbekistan. I completed my bachelor's and master's studies, as well as my PhD in Economics, at Tashkent State University of Economics.",
+  "teaching.c2.title": { uz: "Makroiqtisodiyot", en: "Macroeconomics" },
+  "teaching.c2.term": {
+    uz: "Semestr: Kuzgi · Bakalavriat",
+    en: "Term: Fall · Undergraduate",
   },
-  "about.item1.desc": {
-    uz: "Bakalavriat va magistratura bosqichlarida makroiqtisodiyot yo'nalishidagi fanlarni o'qitaman va makroiqtisodiy siyosat bo'yicha tadqiqotlar olib boraman.",
-    en: "I teach macroeconomics courses at the bachelor's and master's levels and conduct research on macroeconomic policy.",
+  "teaching.c2.desc": {
+    uz: "Bakalavriat bosqichi uchun asosiy fan. Yalpi ichki mahsulot, inflatsiya, bandlik, monetar va fiskal siyosat hamda makroiqtisodiy muvozanat modellari qamrab olinadi.",
+    en: "A core undergraduate course covering GDP, inflation, employment, monetary and fiscal policy, and models of macroeconomic equilibrium.",
   },
-    // ---- Research page ----
-  "research.pageTitle": { uz: "Tadqiqotlar | Vikorjon A. Bakhriddinov", en: "Research | Vikorjon A. Bakhriddinov" },
-  "research.pageDesc": {
-    uz: "Bahriddinov Viqorjonning tadqiqot yo'nalishlari — makroiqtisodiy siyosat, inflatsiyani targetlash, monetar va fiskal siyosat.",
-    en: "Vikorjon A. Bakhriddinov's research areas — macroeconomic policy, inflation targeting, monetary and fiscal policy.",
+  "teaching.c3.title": {
+    uz: "Makroiqtisodiyot-2 (Advanced Macroeconomics)",
+    en: "Advanced Macroeconomics (Macroeconomics-2)",
   },
-  "research.eyebrow": { uz: "Tadqiqot dasturi", en: "Research Program" },
-  "research.title": { uz: "Tadqiqotlarim", en: "My Research" },
-  "research.desc": {
-    uz: "Tadqiqotlarim O'zbekistonda makroiqtisodiy barqarorlikni ta'minlovchi siyosat vositalarini, xususan inflatsiyani targetlash rejimini chuqur o'rganishga qaratilgan.",
-    en: "My research focuses on the policy tools that ensure macroeconomic stability in Uzbekistan, with particular attention to the inflation targeting regime.",
+  "teaching.c3.term": {
+    uz: "Semestr: Bahorgi · Magistratura",
+    en: "Term: Spring · Graduate",
   },
-  "research.phd.title": { uz: "PhD mavzusi", en: "PhD Topic" },
-  "research.phd.desc": {
-    uz: "«O'zbekistonda inflatsiyani targetlash rejimini amalga oshirishning iqtisodiy o'sishga ta'sirini baholash» — Toshkent davlat iqtisodiyot universiteti.",
-    en: "\"Assessing the Impact of Implementing an Inflation Targeting Regime on Economic Growth in Uzbekistan\" — Tashkent State University of Economics.",
-  },
-  "research.current.title": { uz: "Hozirgi tadqiqot mavzusi", en: "Current Research Topic" },
-  "research.current.desc": {
-    uz: "«Tashqi xatarlarning makroiqtisodiy barqarorlikka ta'sirini baholash» — davom etayotgan tadqiqot yo'nalishim.",
-    en: "\"Assessing the Impact of External Risks on Macroeconomic Stability\" — my ongoing research direction.",
-  },
-  "research.areas.eyebrow": { uz: "Yo'nalishlar", en: "Areas" },
-  "research.areas.title": { uz: "Asosiy ilmiy qiziqishlarim", en: "My Main Research Interests" },
-  "research.card1.title": { uz: "Makroiqtisodiy siyosat", en: "Macroeconomic Policy" },
-  "research.card1.desc": {
-    uz: "Milliy iqtisodiyotning barqaror rivojlanishini ta'minlovchi makroiqtisodiy siyosat vositalari va ularning samaradorligini tahlil qilaman.",
-    en: "I analyze macroeconomic policy tools and their effectiveness in ensuring the sustainable development of the national economy.",
-  },
-  "research.card2.title": { uz: "Inflatsiyani targetlash", en: "Inflation Targeting" },
-  "research.card2.desc": {
-    uz: "O'zbekiston markaziy banki tomonidan qo'llanilayotgan inflatsiyani targetlash rejimining iqtisodiy o'sish va aholi turmush darajasiga ta'sirini baholayman.",
-    en: "I assess the impact of the inflation targeting regime applied by the Central Bank of Uzbekistan on economic growth and living standards.",
-  },
-  "research.card3.title": { uz: "Monetar siyosat", en: "Monetary Policy" },
-  "research.card3.desc": {
-    uz: "Markaziy bank monetar siyosat vositalarining narxlar barqarorligi va moliyaviy barqarorlikka ta'sirini o'rganaman.",
-    en: "I study the impact of the central bank's monetary policy tools on price stability and financial stability.",
-  },
-  "research.card4.title": { uz: "Fiskal siyosat va institutsionalizm", en: "Fiscal Policy &amp; Institutionalism" },
-  "research.card4.desc": {
-    uz: "Fiskal siyosat choralarining institutsional asoslari, davlat byudjeti xarajatlarini prognozlash va baholash usullarini takomillashtiraman.",
-    en: "I work on improving the institutional foundations of fiscal policy measures and the methods used to forecast and assess state budget expenditures.",
+  "teaching.c3.desc": {
+    uz: "Magistratura bosqichi talabalari uchun chuqurlashtirilgan fan. Dinamik makroiqtisodiy modellar, iqtisodiy o'sish nazariyalari va makroiqtisodiy siyosatning miqdoriy tahlili o'rganiladi.",
+    en: "An advanced course for master's students covering dynamic macroeconomic models, theories of economic growth, and the quantitative analysis of macroeconomic policy.",
   },
 
-  // ---- Education page ----
-  "education.pageTitle": { uz: "Ta'lim | Vikorjon A. Bakhriddinov", en: "Education | Vikorjon A. Bakhriddinov" },
-  "education.pageDesc": {
-    uz: "Bahriddinov Viqorjonning ta'lim yo'li va o'qituvchilik faoliyati.",
-    en: "Vikorjon A. Bakhriddinov's educational path and teaching activity.",
+  // ---- Publications ----
+  "publications.pageTitle": {
+    uz: "Ilmiy nashrlar | Viqorjon Bahriddinov",
+    en: "Publications | Vikorjon A. Bakhriddinov",
   },
-  "education.eyebrow": { uz: "Ta'lim", en: "Education" },
-  "education.title": { uz: "Ta'lim yo'lim", en: "My Educational Path" },
-  "education.phd.period": { uz: "PhD", en: "PhD" },
-  "education.phd.title": { uz: "Iqtisod fanlari bo'yicha falsafa doktori (PhD)", en: "PhD in Economics" },
-  "education.phd.org": { uz: "Toshkent davlat iqtisodiyot universiteti", en: "Tashkent State University of Economics" },
-  "education.phd.desc": {
-    uz: "Dissertatsiya mavzusi: «O'zbekistonda inflatsiyani targetlash rejimini amalga oshirishning iqtisodiy o'sishga ta'sirini baholash».",
-    en: "Dissertation topic: \"Assessing the Impact of Implementing an Inflation Targeting Regime on Economic Growth in Uzbekistan.\"",
-  },
-  "education.master.period": { uz: "Magistratura", en: "Master's" },
-  "education.master.title": { uz: "Iqtisodiyot yo'nalishi bo'yicha magistr", en: "Master's Degree in Economics" },
-  "education.master.org": { uz: "Toshkent davlat iqtisodiyot universiteti", en: "Tashkent State University of Economics" },
-  "education.bachelor.period": { uz: "Bakalavriat", en: "Bachelor's" },
-  "education.bachelor.title": { uz: "Iqtisodiyot yo'nalishi bo'yicha bakalavr", en: "Bachelor's Degree in Economics" },
-  "education.bachelor.org": { uz: "Toshkent davlat iqtisodiyot universiteti", en: "Tashkent State University of Economics" },
-  "education.teach.eyebrow": { uz: "O'qituvchilik faoliyatim", en: "My Teaching" },
-  "education.teach.title": { uz: "O'qitadigan fanlarim", en: "Courses I Teach" },
-  "education.teach.bachelorGroup": { uz: "Bakalavriat", en: "Bachelor's" },
-  "education.teach.masterGroup": { uz: "Magistratura", en: "Master's" },
-  "education.course.institutional": { uz: "Institutsional iqtisodiyot", en: "Institutional Economics" },
-  "education.course.macro": { uz: "Makroiqtisodiyot", en: "Macroeconomics" },
-  "education.course.dynamicMacro": { uz: "Dinamik makroiqtisodiyot", en: "Dynamic Macroeconomics" },
-  "education.course.macro2": { uz: "Makroiqtisodiyot-2", en: "Macroeconomics-2" },
-
-  // ---- Projects page ----
-  "projects.pageTitle": { uz: "Loyihalar | Vikorjon A. Bakhriddinov", en: "Projects | Vikorjon A. Bakhriddinov" },
-  "projects.pageDesc": {
-    uz: "Bahriddinov Viqorjon ishtirok etgan ilmiy loyihalar va grantlar.",
-    en: "Research projects and grants Vikorjon A. Bakhriddinov has taken part in.",
-  },
-  "projects.eyebrow": { uz: "Ilmiy faoliyat", en: "Research Activity" },
-  "projects.title": { uz: "Loyihalarim va grantlarim", en: "My Projects &amp; Grants" },
-  "projects.desc": {
-    uz: "Ishtirok etgan amaliy va fundamental ilmiy loyihalarim.",
-    en: "The applied and fundamental research projects I have taken part in.",
-  },
-  "projects.card1.title": {
-    uz: "Mamlakatlarga xos xatarlarni tasniflash tizimining milliy modeli",
-    en: "National Model for the Country Risk Classification System",
-  },
-  "projects.card1.desc": {
-    uz: "Iqtisodiy hamkorlik va taraqqiyot tashkiloti (OECD) indikatorlari asosida \"Mamlakatlarga xos xatarlarni tasniflash tizimi\"dagi O'zbekistonning o'rnini baholovchi milliy modelni ishlab chiqdim.",
-    en: "I developed a national model assessing Uzbekistan's position in the \"Country Risk Classification System\" based on OECD indicators.",
-  },
-  "projects.card1.tag1": { uz: "Amaliy loyiha", en: "Applied Project" },
-  "projects.card1.tag2": { uz: "Loyiha menejeri", en: "Project Manager" },
-  "projects.card2.title": {
-    uz: "Mahallani ijtimoiy-iqtisodiy qo'llab-quvvatlash va rivojlantirish",
-    en: "Socio-Economic Support and Development of the Mahalla",
-  },
-  "projects.card2.desc": {
-    uz: "Mahallani ijtimoiy-iqtisodiy qo'llab-quvvatlash va rivojlanishining ilmiy-uslubiy va metodologik asoslarini takomillashtirdim.",
-    en: "I improved the scientific and methodological foundations for the socio-economic support and development of the mahalla.",
-  },
-  "projects.card2.tag1": { uz: "Fundamental loyiha", en: "Fundamental Project" },
-  "projects.card2.tag2": { uz: "Katta ilmiy xodim", en: "Senior Researcher" },
-
-  // ---- Publications page ----
-  "publications.pageTitle": { uz: "Ilmiy nashrlar | Vikorjon A. Bakhriddinov", en: "Publications | Vikorjon A. Bakhriddinov" },
   "publications.pageDesc": {
-    uz: "Bahriddinov Viqorjonning jurnal maqolalari va boshqa ilmiy nashrlari.",
+    uz: "Viqorjon Bahriddinovning jurnal maqolalari va boshqa ilmiy nashrlari.",
     en: "Vikorjon A. Bakhriddinov's journal articles and other academic publications.",
   },
   "publications.eyebrow": { uz: "Tadqiqot natijalari", en: "Research Output" },
-  "publications.title": { uz: "Ilmiy nashrlarim", en: "My Publications" },
+  "publications.title": { uz: "Ilmiy nashrlar", en: "Publications" },
   "publications.desc": {
-    uz: "Jurnal maqolalari va boshqa ilmiy nashrlarimning ro'yxati, eng yangisidan boshlab. To'liq ro'yxatni <a href=\"https://scholar.google.com/citations?user=NvuegasAAAAJ&hl=ru\">Google Scholar</a> va <a href=\"https://orcid.org/0000-0002-9169-5316\">ORCID</a> profillarimda ko'rishingiz mumkin.",
-    en: "A list of my journal articles and other publications, newest first. You can find the full list on my <a href=\"https://scholar.google.com/citations?user=NvuegasAAAAJ&hl=ru\">Google Scholar</a> and <a href=\"https://orcid.org/0000-0002-9169-5316\">ORCID</a> profiles.",
+    uz: "Jurnal maqolalari va boshqa ilmiy nashrlarim, eng yangisidan boshlab. To'liq ro'yxat <a href=\"https://scholar.google.com/citations?user=NvuegasAAAAJ&hl=ru\">Google Scholar</a> va <a href=\"https://orcid.org/0000-0002-9169-5316\">ORCID</a> profillarimda.",
+    en: "My journal articles and other publications, newest first. The full list is on my <a href=\"https://scholar.google.com/citations?user=NvuegasAAAAJ&hl=ru\">Google Scholar</a> and <a href=\"https://orcid.org/0000-0002-9169-5316\">ORCID</a> profiles.",
   },
   "publications.autoNote": {
-    uz: "Bu ro'yxat ORCID profilimdagi yangi nashrlar bilan avtomatik ravishda to'ldirib boriladi.",
-    en: "This list is automatically supplemented with new publications from my ORCID profile.",
+    uz: "Ro'yxat ORCID profilimdagi yangi nashrlar bilan avtomatik to'ldirib boriladi.",
+    en: "This list is automatically supplemented with new works from my ORCID profile.",
   },
   "publications.filter.all": { uz: "Barchasi", en: "All" },
   "publications.filter.journal": { uz: "Jurnal maqolasi", en: "Journal Article" },
@@ -239,51 +140,91 @@ var translations = {
   "publications.tag.chapter": { uz: "Kitob bo'limi", en: "Book Chapter" },
   "publications.tag.other": { uz: "Boshqa", en: "Other" },
 
-  // ---- Contact page ----
-  "contact.pageTitle": { uz: "Bog'lanish | Vikorjon A. Bakhriddinov", en: "Contact | Vikorjon A. Bakhriddinov" },
-  "contact.pageDesc": {
-    uz: "Bahriddinov Viqorjon bilan bog'lanish uchun aloqa ma'lumotlari va forma.",
-    en: "Contact details and a message form to reach Vikorjon A. Bakhriddinov.",
+  // ---- Events ----
+  "events.pageTitle": {
+    uz: "Tadbirlar | Viqorjon Bahriddinov",
+    en: "Events | Vikorjon A. Bakhriddinov",
   },
-  "contact.eyebrow": { uz: "Bog'lanish", en: "Contact" },
-  "contact.title": { uz: "Aloqa", en: "Contact" },
-  "contact.desc": {
-    uz: "Hamkorlik, taklifnomalar yoki tadqiqotlarim haqida savollar bo'yicha bemalol murojaat qiling.",
-    en: "Feel free to reach out regarding collaboration, invitations, or questions about my research.",
+  "events.pageDesc": {
+    uz: "Viqorjon Bahriddinov ishtirokidagi tadbirlar va xalqaro hamkorlik.",
+    en: "Events and international cooperation involving Vikorjon A. Bakhriddinov.",
   },
-  "contact.detailsTitle": { uz: "Aloqa ma'lumotlarim", en: "My Contact Details" },
-  "contact.labelEmail": { uz: "Elektron pochta", en: "Email" },
-  "contact.labelInstitution": { uz: "Muassasa", en: "Institution" },
-  "contact.labelLocation": { uz: "Manzil", en: "Location" },
-  "contact.labelWebsite": { uz: "Veb-sayt", en: "Website" },
-  "contact.institutionValue": {
-    uz: "Toshkent davlat iqtisodiyot universiteti",
-    en: "Tashkent State University of Economics",
+  "events.eyebrow": { uz: "Tadbirlar va hamkorlik", en: "Events & Collaboration" },
+  "events.title": { uz: "Tadbirlar", en: "Events" },
+  "events.lead": {
+    uz: "Ilmiy loyihalar, konferensiyalar, seminarlar va xalqaro hamkorlik doirasidagi faoliyatim.",
+    en: "My research projects, conferences, seminars, and international cooperation activities.",
   },
-  "contact.locationValue": { uz: "Toshkent, O'zbekiston", en: "Tashkent, Uzbekistan" },
-  "contact.profilesTitle": { uz: "Ilmiy profillarim", en: "My Academic Profiles" },
-  "contact.formTitle": { uz: "Xabar yuborish", en: "Send a Message" },
-  "contact.labelName": { uz: "Ism", en: "Name" },
-  "contact.labelEmailForm": { uz: "Elektron pochta", en: "Email" },
-  "contact.labelSubject": { uz: "Mavzu", en: "Subject" },
-  "contact.labelMessage": { uz: "Xabar", en: "Message" },
-  "contact.sendButton": { uz: "Xabar yuborish", en: "Send Message" },
-  "contact.formNote": {
-    uz: "Bu tugma xabar oldindan to'ldirilgan holda pochta dasturingizni ochadi.",
-    en: "This button opens your email client with the message pre-filled.",
+  "events.empty": {
+    uz: "Hozircha tadbirlar qo'shilmagan.",
+    en: "No events have been added yet.",
   },
-  "contact.formStatus": {
-    uz: "Elektron pochta dasturingiz ochilmoqda...",
+
+  // ---- Office hours ----
+  "oh.pageTitle": {
+    uz: "Qabul vaqtlari | Viqorjon Bahriddinov",
+    en: "Office Hours | Vikorjon A. Bakhriddinov",
+  },
+  "oh.pageDesc": {
+    uz: "Viqorjon Bahriddinov bilan uchrashuv va maslahat uchun qabul vaqtlari.",
+    en: "Office hours for consultations and appointments with Vikorjon A. Bakhriddinov.",
+  },
+  "oh.eyebrow": { uz: "Maslahat va uchrashuv", en: "Consultation & Availability" },
+  "oh.title": { uz: "Qabul vaqtlari", en: "Office Hours" },
+  "oh.lead": {
+    uz: "Talabalar va hamkasblar uchun maslahat vaqtlari. Uchrashuvni quyidagi shakl orqali so'rashingiz yoki to'g'ridan-to'g'ri elektron pochta yozishingiz mumkin.",
+    en: "Consultation hours for students and colleagues. You can request an appointment using the form below or simply email me directly.",
+  },
+  "oh.slotTitle": { uz: "Haftalik qabul vaqti", en: "Weekly Office Hours" },
+  "oh.slotTime": {
+    uz: "Seshanba va Payshanba, 14:00–16:00",
+    en: "Tuesdays & Thursdays, 2:00–4:00 PM",
+  },
+  "oh.slotPlace": {
+    uz: "Makroiqtisodiy siyosat va prognozlashtirish kafedrasi, Toshkent davlat iqtisodiyot universiteti.",
+    en: "Department of Macroeconomic Policy and Forecasting, Tashkent State University of Economics.",
+  },
+  "oh.altTitle": { uz: "Onlayn uchrashuv", en: "Online Meeting" },
+  "oh.altDesc": {
+    uz: "Agar belgilangan vaqtlar sizga to'g'ri kelmasa, onlayn uchrashuvni ham kelishishimiz mumkin — shaklda buni izohda ko'rsating.",
+    en: "If the scheduled times do not suit you, we can also arrange an online meeting — just mention it in the note field.",
+  },
+  "oh.emailLabel": { uz: "Elektron pochta", en: "Email" },
+  "oh.formTitle": { uz: "Uchrashuv so'rovi", en: "Appointment Request" },
+  "oh.formHint": {
+    uz: "Shaklni to'ldiring — so'rov elektron pochta orqali menga yuboriladi.",
+    en: "Fill out the form — the request will be sent to me by email.",
+  },
+  "oh.fieldDate": { uz: "Sana", en: "Date" },
+  "oh.fieldTime": { uz: "Vaqt", en: "Time" },
+  "oh.fieldName": { uz: "Ism-familiya", en: "Full name" },
+  "oh.fieldCourse": { uz: "Fan / yo'nalish", en: "Course / topic" },
+  "oh.fieldNote": { uz: "Izoh", en: "Note" },
+  "oh.course1": { uz: "Institutsional iqtisodiyot", en: "Institutional Economics" },
+  "oh.course2": { uz: "Makroiqtisodiyot", en: "Macroeconomics" },
+  "oh.course3": { uz: "Makroiqtisodiyot-2", en: "Advanced Macroeconomics" },
+  "oh.course4": { uz: "Ilmiy tadqiqot / boshqa", en: "Research / other" },
+  "oh.submit": { uz: "So'rov yuborish", en: "Submit Request" },
+  "oh.formNote": {
+    uz: "Tugma bosilganda so'rov oldindan to'ldirilgan holda pochta dasturingizda ochiladi.",
+    en: "Clicking the button opens the request pre-filled in your email client.",
+  },
+  "oh.formStatus": {
+    uz: "Pochta dasturingiz ochilmoqda...",
     en: "Opening your email client...",
   },
+  "oh.mailSubject": { uz: "Qabul vaqti uchun so'rov", en: "Office hours request" },
+  "oh.mailDate": { uz: "Sana", en: "Date" },
+  "oh.mailTime": { uz: "Vaqt", en: "Time" },
+  "oh.mailName": { uz: "Ism-familiya", en: "Name" },
+  "oh.mailCourse": { uz: "Fan", en: "Course" },
+  "oh.mailNote": { uz: "Izoh", en: "Note" },
 };
 
 document.addEventListener("DOMContentLoaded", function () {
   initMobileNav();
-  highlightActiveNavLink();
-  initThemeToggle();
   initPublications();
-  initContactForm();
+  initOfficeHoursForm();
   setFooterYear();
   initLanguageSwitch();
 });
@@ -307,51 +248,6 @@ function initMobileNav() {
       toggle.setAttribute("aria-expanded", "false");
     });
   });
-}
-
-// Highlight the nav link matching the current page (data-page on <body>)
-function highlightActiveNavLink() {
-  var page = document.body.getAttribute("data-page");
-  if (!page) return;
-
-  document.querySelectorAll(".nav-menu a[data-page]").forEach(function (link) {
-    if (link.getAttribute("data-page") === page) {
-      link.classList.add("active");
-    }
-  });
-}
-
-// ==========================================================================
-// Day/night theme toggle (light is the default)
-// ==========================================================================
-
-var SUN_ICON =
-  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>';
-var MOON_ICON =
-  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>';
-
-function initThemeToggle() {
-  var button = document.querySelector(".theme-toggle");
-  if (!button) return;
-
-  updateThemeIcon(button);
-
-  button.addEventListener("click", function () {
-    var isDark = document.documentElement.getAttribute("data-theme") === "dark";
-    if (isDark) {
-      document.documentElement.removeAttribute("data-theme");
-      window.localStorage.setItem("site-theme", "light");
-    } else {
-      document.documentElement.setAttribute("data-theme", "dark");
-      window.localStorage.setItem("site-theme", "dark");
-    }
-    updateThemeIcon(button);
-  });
-}
-
-function updateThemeIcon(button) {
-  var isDark = document.documentElement.getAttribute("data-theme") === "dark";
-  button.innerHTML = isDark ? SUN_ICON : MOON_ICON;
 }
 
 // ==========================================================================
@@ -441,21 +337,20 @@ function fetchOrcidWorks() {
         });
       });
 
-      var existing = window.__pubs.map(function (p) {
-        return normalizeTitle(p.title);
-      });
-
-      var added = fetched.filter(function (p) {
+      var added = [];
+      fetched.forEach(function (p) {
         var norm = normalizeTitle(p.title);
-        return !existing.some(function (e) {
+        var seen = window.__pubs.some(function (existing) {
+          var e = normalizeTitle(existing.title);
           return e.slice(0, 40) === norm.slice(0, 40);
         });
+        if (!seen) {
+          window.__pubs.push(p);
+          added.push(p);
+        }
       });
 
-      if (added.length > 0) {
-        window.__pubs = window.__pubs.concat(added);
-        renderPublications();
-      }
+      if (added.length > 0) renderPublications();
     })
     .catch(function () {
       // Offline yoki ORCID mavjud emas — qo'lda kiritilgan ro'yxat ko'rsatilaveradi.
@@ -487,7 +382,7 @@ function renderPublications() {
     return (a.auto ? 1 : 0) - (b.auto ? 1 : 0);
   });
 
-  var html = sorted
+  list.innerHTML = sorted
     .map(function (p) {
       var tagKey = "publications.tag." + p.type;
       var tagLabel = translations[tagKey] ? translations[tagKey][lang] : p.type;
@@ -495,7 +390,7 @@ function renderPublications() {
       var linksHtml = "";
       if (p.links && p.links.length > 0) {
         linksHtml =
-          '<div class="card-links">' +
+          '<div class="pub-links">' +
           p.links
             .map(function (link) {
               var label =
@@ -515,25 +410,21 @@ function renderPublications() {
       }
 
       return (
-        '<div class="card publication-item" data-type="' +
+        '<div class="publication-item" data-type="' +
         escapeHtml(p.type) +
         '">' +
-        '<div class="publication-meta">' +
-        '<span class="tag">' +
+        '<div class="pub-meta">' +
+        '<span class="pub-type">' +
         escapeHtml(tagLabel) +
         "</span>" +
-        (p.year ? '<span class="publication-year">' + p.year + "</span>" : "") +
-        (p.auto ? '<span class="tag tag-auto">ORCID</span>' : "") +
+        (p.year ? '<span class="pub-year">' + p.year + "</span>" : "") +
+        (p.auto ? '<span class="pub-badge">ORCID</span>' : "") +
         "</div>" +
         "<h3>" +
         escapeHtml(p.title) +
         "</h3>" +
-        (p.authors
-          ? '<p class="publication-authors">' + escapeHtml(p.authors) + "</p>"
-          : "") +
-        (p.venue
-          ? '<p class="publication-venue">' + escapeHtml(p.venue) + "</p>"
-          : "") +
+        (p.authors ? '<p class="pub-authors">' + escapeHtml(p.authors) + "</p>" : "") +
+        (p.venue ? '<p class="pub-venue">' + escapeHtml(p.venue) + "</p>" : "") +
         (p.desc ? "<p>" + escapeHtml(p.desc[lang] || p.desc.uz) + "</p>" : "") +
         linksHtml +
         "</div>"
@@ -541,7 +432,6 @@ function renderPublications() {
     })
     .join("");
 
-  list.innerHTML = html;
   applyPublicationFilter();
 }
 
@@ -554,18 +444,65 @@ function applyPublicationFilter() {
   });
 }
 
-function escapeHtml(value) {
-  return String(value).replace(/[&<>"']/g, function (c) {
-    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
-  });
+// ==========================================================================
+// Events (events-data.js)
+// ==========================================================================
+
+function renderEvents() {
+  var list = document.getElementById("events-list");
+  if (!list) return;
+
+  var lang = window.__currentLang || "uz";
+  var events = typeof siteEvents !== "undefined" ? siteEvents : [];
+
+  if (events.length === 0) {
+    list.innerHTML =
+      '<p class="form-note">' + translations["events.empty"][lang] + "</p>";
+    return;
+  }
+
+  list.innerHTML = events
+    .map(function (e) {
+      var linkHtml = "";
+      if (e.link && e.link.url) {
+        var label =
+          typeof e.link.label === "string"
+            ? e.link.label
+            : e.link.label[lang] || e.link.label.uz;
+        linkHtml =
+          '<div class="pub-links"><a href="' +
+          escapeHtml(e.link.url) +
+          '" target="_blank" rel="noopener">' +
+          escapeHtml(label) +
+          "</a></div>";
+      }
+
+      return (
+        '<article class="entry">' +
+        (e.org ? '<p class="entry-org">' + escapeHtml(pick(e.org, lang)) + "</p>" : "") +
+        "<h3>" +
+        escapeHtml(pick(e.title, lang)) +
+        "</h3>" +
+        (e.date ? '<p class="entry-term">' + escapeHtml(pick(e.date, lang)) + "</p>" : "") +
+        (e.desc ? "<p>" + escapeHtml(pick(e.desc, lang)) + "</p>" : "") +
+        linkHtml +
+        "</article>"
+      );
+    })
+    .join("");
+}
+
+function pick(value, lang) {
+  if (typeof value === "string") return value;
+  return value[lang] || value.uz || "";
 }
 
 // ==========================================================================
-// Contact form: build a mailto: link from the form fields
+// Office hours request form → mailto
 // ==========================================================================
 
-function initContactForm() {
-  var form = document.querySelector(".contact-form");
+function initOfficeHoursForm() {
+  var form = document.querySelector(".oh-form");
   if (!form) return;
 
   var status = form.querySelector(".form-status");
@@ -573,28 +510,43 @@ function initContactForm() {
   form.addEventListener("submit", function (e) {
     e.preventDefault();
 
-    var name = form.querySelector("#name").value.trim();
-    var email = form.querySelector("#email").value.trim();
-    var subject = form.querySelector("#subject").value.trim();
-    var message = form.querySelector("#message").value.trim();
-    var recipient = form.getAttribute("data-recipient") || "";
+    var lang = window.__currentLang || "uz";
+    var t = function (key) {
+      return translations[key][lang];
+    };
 
-    var body = message + "\n\n— " + name + " (" + email + ")";
-    var mailto =
+    var recipient = form.getAttribute("data-recipient") || "";
+    var date = form.querySelector("#oh-date").value;
+    var time = form.querySelector("#oh-time").value;
+    var name = form.querySelector("#oh-name").value.trim();
+    var course = form.querySelector("#oh-course").value;
+    var note = form.querySelector("#oh-note").value.trim();
+
+    var body =
+      t("oh.mailName") + ": " + name + "\n" +
+      t("oh.mailDate") + ": " + date + "\n" +
+      t("oh.mailTime") + ": " + time + "\n" +
+      t("oh.mailCourse") + ": " + course +
+      (note ? "\n" + t("oh.mailNote") + ": " + note : "");
+
+    window.location.href =
       "mailto:" +
       recipient +
       "?subject=" +
-      encodeURIComponent(subject) +
+      encodeURIComponent(t("oh.mailSubject")) +
       "&body=" +
       encodeURIComponent(body);
 
-    window.location.href = mailto;
-
     if (status) {
-      var lang = window.__currentLang || "uz";
-      status.textContent = translations["contact.formStatus"][lang];
+      status.textContent = t("oh.formStatus");
       status.classList.add("visible");
     }
+  });
+}
+
+function escapeHtml(value) {
+  return String(value).replace(/[&<>"']/g, function (c) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
   });
 }
 
@@ -606,7 +558,7 @@ function setFooterYear() {
 }
 
 // ==========================================================================
-// Bilingual UZ/EN support: swap text via data-i18n attributes
+// Bilingual UZ/EN support
 // ==========================================================================
 
 function initLanguageSwitch() {
@@ -659,13 +611,9 @@ function applyLanguage(lang) {
   var descKey = document.body.getAttribute("data-i18n-desc");
   if (descKey && translations[descKey]) {
     var metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) {
-      metaDesc.setAttribute("content", translations[descKey][lang]);
-    }
+    if (metaDesc) metaDesc.setAttribute("content", translations[descKey][lang]);
   }
 
-  // Nashrlar ro'yxati dinamik render qilinadi — til o'zgarganda qayta chiziladi.
-  if (document.getElementById("publications-list")) {
-    renderPublications();
-  }
+  if (document.getElementById("publications-list")) renderPublications();
+  if (document.getElementById("events-list")) renderEvents();
 }

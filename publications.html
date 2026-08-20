@@ -3,34 +3,31 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ilmiy nashrlar | Vikorjon A. Bakhriddinov</title>
-  <meta name="description" content="Bahriddinov Viqorjonning jurnal maqolalari va boshqa ilmiy nashrlari." />
+  <title>Ilmiy nashrlar | Viqorjon Bahriddinov</title>
+  <meta name="description" content="Viqorjon Bahriddinovning jurnal maqolalari va boshqa ilmiy nashrlari." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/style.css" />
-  <script>(function(){try{if(localStorage.getItem("site-theme")==="dark"){document.documentElement.setAttribute("data-theme","dark");}}catch(e){}})();</script>
 </head>
 <body data-page="publications" data-i18n-title="publications.pageTitle" data-i18n-desc="publications.pageDesc">
 
   <header class="site-header">
     <div class="container navbar">
-      <a href="index.html" class="brand"><span class="brand-mark">VB</span><span class="brand-name">Vikorjon A. Bakhriddinov</span></a>
-      <ul class="nav-menu">
-        <li><a href="index.html" data-page="home" data-i18n="nav.home">Bosh sahifa</a></li>
-        <li><a href="about.html" data-page="about" data-i18n="nav.about">Men haqimda</a></li>
-        <li><a href="research.html" data-page="research" data-i18n="nav.research">Tadqiqotlar</a></li>
-        <li><a href="education.html" data-page="education" data-i18n="nav.education">Ta'lim</a></li>
-        <li><a href="projects.html" data-page="projects" data-i18n="nav.projects">Loyihalar</a></li>
-        <li><a href="publications.html" data-page="publications" data-i18n="nav.publications">Ilmiy nashrlar</a></li>
-        <li><a href="contact.html" data-page="contact" data-i18n="nav.contact">Bog'lanish</a></li>
-      </ul>
-      <div class="navbar-controls">
+      <a href="index.html" class="brand" data-i18n="brand">Viqorjon Bahriddinov</a>
+      <div class="nav-right">
+        <ul class="nav-menu">
+          <li><a href="index.html" data-i18n="nav.bio">Men haqimda</a></li>
+          <li><a href="teaching.html" data-i18n="nav.teaching">Dars berish</a></li>
+          <li><a href="publications.html" class="active" data-i18n="nav.publications">Ilmiy nashrlar</a></li>
+          <li><a href="events.html" data-i18n="nav.events">Tadbirlar</a></li>
+          <li><a href="office-hours.html" data-i18n="nav.officeHours">Qabul vaqtlari</a></li>
+        </ul>
         <div class="lang-switch">
           <button type="button" data-lang="uz">UZ</button>
           <button type="button" data-lang="en">EN</button>
         </div>
-        <button type="button" class="theme-toggle" aria-label="Tun/kun rejimi"></button>
-        <button class="nav-toggle" aria-label="Menyuni ochish" aria-expanded="false">
+        <button class="nav-toggle" aria-label="Menyu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
       </div>
@@ -40,21 +37,20 @@
   <main>
     <section class="page-header">
       <div class="container">
-        <p class="eyebrow" data-i18n="publications.eyebrow">Tadqiqot natijalari</p>
-        <h1 class="section-title" data-i18n="publications.title">Ilmiy nashrlarim</h1>
-        <p class="section-description" data-i18n-html="publications.desc">
-          Jurnal maqolalari va boshqa ilmiy nashrlarimning ro'yxati, eng yangisidan boshlab. To'liq
-          ro'yxatni
+        <span class="eyebrow" data-i18n="publications.eyebrow">Tadqiqot natijalari</span>
+        <h1 data-i18n="publications.title">Ilmiy nashrlar</h1>
+        <p class="lead" data-i18n-html="publications.desc">
+          Jurnal maqolalari va boshqa ilmiy nashrlarim, eng yangisidan boshlab. To'liq ro'yxat
           <a href="https://scholar.google.com/citations?user=NvuegasAAAAJ&hl=ru">Google Scholar</a>
-          va <a href="https://orcid.org/0000-0002-9169-5316">ORCID</a> profillarimda ko'rishingiz mumkin.
+          va <a href="https://orcid.org/0000-0002-9169-5316">ORCID</a> profillarimda.
         </p>
         <p class="auto-note" data-i18n="publications.autoNote">
-          Bu ro'yxat ORCID profilimdagi yangi nashrlar bilan avtomatik ravishda to'ldirib boriladi.
+          Ro'yxat ORCID profilimdagi yangi nashrlar bilan avtomatik to'ldirib boriladi.
         </p>
       </div>
     </section>
 
-    <section class="section section--tight">
+    <section class="section">
       <div class="container">
         <div class="filter-bar">
           <button class="filter-btn active" data-filter="all" data-i18n="publications.filter.all">Barchasi</button>
@@ -63,15 +59,21 @@
           <button class="filter-btn" data-filter="other" data-i18n="publications.filter.other">Boshqa</button>
         </div>
 
-        <div class="grid grid-2" id="publications-list"></div>
+        <div class="pub-list" id="publications-list"></div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-grid">
-      <p>&copy; <span data-year></span> Bahriddinov Viqorjon</p>
-      <p data-i18n="footer.location">Toshkent, O'zbekiston</p>
+    <div class="container footer-inner">
+      <p class="footer-name" data-i18n="brand">Viqorjon Bahriddinov</p>
+      <p class="footer-areas" data-i18n="hero.eyebrow">Tadqiqotchi · O'qituvchi · Data analitik</p>
+      <div class="footer-links">
+        <a href="mailto:v.bakhriddinov@tsue.uz">v.bakhriddinov@tsue.uz</a>
+        <a href="index.html" data-i18n="nav.bio">Men haqimda</a>
+        <a href="office-hours.html" data-i18n="nav.officeHours">Qabul vaqtlari</a>
+      </div>
+      <p class="footer-copy">© <span data-year></span> <span data-i18n="brand">Viqorjon Bahriddinov</span></p>
     </div>
   </footer>
 

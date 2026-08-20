@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qabul vaqtlari | Viqorjon Bahriddinov</title>
+  <meta name="description" content="Viqorjon Bahriddinov bilan uchrashuv va maslahat uchun qabul vaqtlari." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="office-hours" data-i18n-title="oh.pageTitle" data-i18n-desc="oh.pageDesc">
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand" data-i18n="brand">Viqorjon Bahriddinov</a>
+      <div class="nav-right">
+        <ul class="nav-menu">
+          <li><a href="index.html" data-i18n="nav.bio">Men haqimda</a></li>
+          <li><a href="teaching.html" data-i18n="nav.teaching">Dars berish</a></li>
+          <li><a href="publications.html" data-i18n="nav.publications">Ilmiy nashrlar</a></li>
+          <li><a href="events.html" data-i18n="nav.events">Tadbirlar</a></li>
+          <li><a href="office-hours.html" class="active" data-i18n="nav.officeHours">Qabul vaqtlari</a></li>
+        </ul>
+        <div class="lang-switch">
+          <button type="button" data-lang="uz">UZ</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+        <button class="nav-toggle" aria-label="Menyu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow" data-i18n="oh.eyebrow">Maslahat va uchrashuv</span>
+        <h1 data-i18n="oh.title">Qabul vaqtlari</h1>
+        <p class="lead" data-i18n="oh.lead">Talabalar va hamkasblar uchun maslahat vaqtlari. Uchrashuvni quyidagi shakl orqali so'rashingiz yoki to'g'ridan-to'g'ri elektron pochta yozishingiz mumkin.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="oh-grid divider-top">
+
+          <div>
+            <div class="oh-slot">
+              <h3 data-i18n="oh.slotTitle">Haftalik qabul vaqti</h3>
+              <p class="oh-time" data-i18n="oh.slotTime">Seshanba va Payshanba, 14:00–16:00</p>
+              <p data-i18n="oh.slotPlace">Makroiqtisodiy siyosat va prognozlashtirish kafedrasi, Toshkent davlat iqtisodiyot universiteti.</p>
+            </div>
+
+            <div class="oh-slot">
+              <h3 data-i18n="oh.altTitle">Onlayn uchrashuv</h3>
+              <p data-i18n="oh.altDesc">Agar belgilangan vaqtlar sizga to'g'ri kelmasa, onlayn uchrashuvni ham kelishishimiz mumkin — shaklda buni izohda ko'rsating.</p>
+              <p class="aside-label" data-i18n="oh.emailLabel">Elektron pochta</p>
+              <a href="mailto:v.bakhriddinov@tsue.uz">v.bakhriddinov@tsue.uz</a>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <h3 data-i18n="oh.formTitle">Uchrashuv so'rovi</h3>
+            <p class="form-hint" data-i18n="oh.formHint">Shaklni to'ldiring — so'rov elektron pochta orqali menga yuboriladi.</p>
+
+            <form class="oh-form" data-recipient="v.bakhriddinov@tsue.uz">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="oh-date" data-i18n="oh.fieldDate">Sana</label>
+                  <input type="date" id="oh-date" required />
+                </div>
+                <div class="form-group">
+                  <label for="oh-time" data-i18n="oh.fieldTime">Vaqt</label>
+                  <input type="time" id="oh-time" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="oh-name" data-i18n="oh.fieldName">Ism-familiya</label>
+                <input type="text" id="oh-name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="oh-course" data-i18n="oh.fieldCourse">Fan / yo'nalish</label>
+                <select id="oh-course">
+                  <option data-i18n="oh.course1">Institutsional iqtisodiyot</option>
+                  <option data-i18n="oh.course2">Makroiqtisodiyot</option>
+                  <option data-i18n="oh.course3">Makroiqtisodiyot-2</option>
+                  <option data-i18n="oh.course4">Ilmiy tadqiqot / boshqa</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="oh-note" data-i18n="oh.fieldNote">Izoh</label>
+                <textarea id="oh-note" rows="3"></textarea>
+              </div>
+
+              <button type="submit" class="btn" data-i18n="oh.submit">So'rov yuborish</button>
+              <p class="form-status"></p>
+              <p class="form-note" data-i18n="oh.formNote">Tugma bosilganda so'rov oldindan to'ldirilgan holda pochta dasturingizda ochiladi.</p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-name" data-i18n="brand">Viqorjon Bahriddinov</p>
+      <p class="footer-areas" data-i18n="hero.eyebrow">Tadqiqotchi · O'qituvchi · Data analitik</p>
+      <div class="footer-links">
+        <a href="mailto:v.bakhriddinov@tsue.uz">v.bakhriddinov@tsue.uz</a>
+        <a href="index.html" data-i18n="nav.bio">Men haqimda</a>
+        <a href="teaching.html" data-i18n="nav.teaching">Dars berish</a>
+      </div>
+      <p class="footer-copy">© <span data-year></span> <span data-i18n="brand">Viqorjon Bahriddinov</span></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
