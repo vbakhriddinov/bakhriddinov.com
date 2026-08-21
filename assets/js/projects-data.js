@@ -30,8 +30,8 @@ var siteProjects = [
       en: "Applied project No. AL-8023082021 · Project manager",
     },
     desc: {
-      uz: "Iqtisodiy hamkorlik va taraqqiyot tashkiloti (OECD) indikatorlari asosida O'zbekistonning mamlakat xatarlari tasnifidagi o'rnini baholovchi milliy modelni ishlab chiqish bo'yicha loyihaga rahbarlik qildim.",
-      en: "I led the project developing a national model that assesses Uzbekistan's position in the country risk classification system based on OECD indicators.",
+      uz: "Iqtisodiy hamkorlik va taraqqiyot tashkiloti (OECD) indikatorlari asosida O'zbekistonning mamlakat xatarlari tasnifidagi o'rnini baholovchi milliy modelni ishlab chiqish bo'yicha loyihada loyiha menejeri bo'ldim.",
+      en: "I served as project manager on the project developing a national model that assesses Uzbekistan's position in the country risk classification system based on OECD indicators.",
     },
   },
   {

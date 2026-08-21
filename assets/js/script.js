@@ -9,6 +9,7 @@ var translations = {
   "nav.teaching": { uz: "Dars berish", en: "Teaching" },
   "nav.publications": { uz: "Ilmiy nashrlar", en: "Publications" },
   "nav.projects": { uz: "Ilmiy loyihalar", en: "Research Projects" },
+  "nav.posts": { uz: "Munosabat", en: "Posts" },
   "nav.events": { uz: "Tadbirlar", en: "Events" },
   "nav.officeHours": { uz: "Qabul vaqtlari", en: "Office Hours" },
 
@@ -159,6 +160,26 @@ var translations = {
   "projects.empty": {
     uz: "Hozircha loyihalar qo'shilmagan.",
     en: "No projects have been added yet.",
+  },
+
+  // ---- Posts / Munosabat ----
+  "posts.pageTitle": {
+    uz: "Munosabat | Viqorjon Bahriddinov",
+    en: "Posts | Vikorjon A. Bakhriddinov",
+  },
+  "posts.pageDesc": {
+    uz: "Viqorjon Bahriddinovning ijtimoiy-iqtisodiy masalalar bo'yicha munosabati va sharhlari.",
+    en: "Vikorjon A. Bakhriddinov's commentary on economic and social policy issues.",
+  },
+  "posts.eyebrow": { uz: "Sharh va munosabat", en: "Commentary" },
+  "posts.title": { uz: "Munosabat", en: "Posts" },
+  "posts.lead": {
+    uz: "Iqtisodiy siyosat va dolzarb ijtimoiy-iqtisodiy masalalar bo'yicha shaxsiy munosabatim va sharhlarim.",
+    en: "My personal commentary on economic policy and current socio-economic issues.",
+  },
+  "posts.empty": {
+    uz: "Hozircha munosabat qo'shilmagan.",
+    en: "No posts have been added yet.",
   },
 
   // ---- Events ----
@@ -485,6 +506,58 @@ function renderProjects() {
   );
 }
 
+function renderPosts() {
+  var list = document.getElementById("posts-list");
+  if (!list) return;
+
+  var lang = window.__currentLang || "uz";
+  var posts = typeof sitePosts !== "undefined" ? sitePosts : [];
+
+  if (posts.length === 0) {
+    list.innerHTML =
+      '<p class="form-note">' + translations["posts.empty"][lang] + "</p>";
+    return;
+  }
+
+  list.innerHTML = posts
+    .map(function (p) {
+      var paras = (p.body && (p.body[lang] || p.body.uz)) || [];
+      var bodyHtml = paras
+        .map(function (t) {
+          return "<p>" + escapeHtml(t) + "</p>";
+        })
+        .join("");
+
+      var sourceHtml = "";
+      if (p.source && p.source.url) {
+        var label =
+          typeof p.source.label === "string"
+            ? p.source.label
+            : p.source.label[lang] || p.source.label.uz;
+        sourceHtml =
+          '<div class="pub-links"><a href="' +
+          escapeHtml(p.source.url) +
+          '" target="_blank" rel="noopener">' +
+          escapeHtml(label) +
+          "</a></div>";
+      }
+
+      return (
+        '<article class="post">' +
+        (p.date ? '<p class="post-date">' + escapeHtml(pick(p.date, lang)) + "</p>" : "") +
+        "<h2>" +
+        escapeHtml(pick(p.title, lang)) +
+        "</h2>" +
+        '<div class="post-body">' +
+        bodyHtml +
+        "</div>" +
+        sourceHtml +
+        "</article>"
+      );
+    })
+    .join("");
+}
+
 function renderEntryList(containerId, items, emptyKey) {
   var list = document.getElementById(containerId);
   if (!list) return;
@@ -653,4 +726,5 @@ function applyLanguage(lang) {
   if (document.getElementById("publications-list")) renderPublications();
   if (document.getElementById("events-list")) renderEvents();
   if (document.getElementById("projects-list")) renderProjects();
+  if (document.getElementById("posts-list")) renderPosts();
 }

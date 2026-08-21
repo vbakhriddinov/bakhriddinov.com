@@ -17,6 +17,7 @@ index.html            Bosh sahifa (hero + bio + ma'lumotlar)
 teaching.html         Dars berish (o'qitiladigan fanlar)
 publications.html     Ilmiy nashrlar (dinamik + ORCID avto-yangilash)
 projects.html         Ilmiy loyihalar va grantlar (dinamik)
+posts.html            Munosabat / sharhlar (dinamik)
 events.html           Tadbirlar va xalqaro hamkorlik (dinamik)
 office-hours.html     Qabul vaqtlari + uchrashuv so'rovi shakli
 assets/
@@ -24,6 +25,7 @@ assets/
   js/script.js        Tarjimalar, menyu, nashrlar, loyihalar, tadbirlar, shakl
   js/publications-data.js   Nashrlar ro'yxati (QO'LDA TAHRIRLANADI)
   js/projects-data.js       Ilmiy loyihalar ro'yxati (QO'LDA TAHRIRLANADI)
+  js/posts-data.js          Munosabat matnlari (QO'LDA TAHRIRLANADI)
   js/events-data.js         Tadbirlar ro'yxati (QO'LDA TAHRIRLANADI)
   images/profile.jpg  Profil rasmi (kvadrat, ~600x600 tavsiya etiladi)
 ```

@@ -596,6 +596,51 @@ p {
 }
 
 /* ==========================================================================
+   Posts / Munosabat
+   ========================================================================== */
+
+.post-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.post {
+  max-width: 760px;
+  padding: 30px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.post:first-child {
+  padding-top: 0;
+}
+
+.post:last-child {
+  border-bottom: none;
+}
+
+.post-date {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin: 0 0 10px;
+}
+
+.post h2 {
+  font-size: 1.75rem;
+  margin-bottom: 16px;
+}
+
+.post-body p {
+  font-size: 1.02rem;
+}
+
+.post-body p:last-child {
+  margin-bottom: 0;
+}
+
+/* ==========================================================================
    Office hours
    ========================================================================== */
 
@@ -749,7 +794,7 @@ textarea:focus {
    Responsive
    ========================================================================== */
 
-@media (max-width: 980px) {
+@media (max-width: 1150px) {
   .nav-toggle {
     display: flex;
   }
