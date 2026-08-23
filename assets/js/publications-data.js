@@ -10,17 +10,20 @@
 //     year: 2026,
 //     type: "journal",            // "journal" | "chapter" | "other"
 //     links: [
-//       { label: { uz: "Ko'rish", en: "View" }, url: "https://..." },
+//       { label: VIEW, url: "https://..." },
 //       { label: "DOI", url: "https://doi.org/..." }
 //     ]
 //   },
+//
+// VIEW — "Ko'rish / View" tugmasi (quyida e'lon qilingan).
 //
 // MUHIM: havola HAR DOIM { label: "...", url: "https://..." } ko'rinishida
 // bo'lishi kerak — yalang'och URL yozilsa, ro'yxat butunlay ochilmay qoladi.
 // Har bir blokdan keyin vergul (,) turishi shart.
 //
-// desc (ixtiyoriy) — qisqacha tavsif ikki tilda:
-//   desc: { uz: "...", en: "..." }
+// Agar biror maqolaga qisqacha tavsif qo'shmoqchi bo'lsangiz, blok ichiga
+// quyidagini yozing (ixtiyoriy):
+//   desc: { uz: "...", en: "..." },
 //
 // Eslatma: ORCID profilingizda paydo bo'lgan yangi ishlar saytga avtomatik
 // qo'shiladi (script.js dagi fetchOrcidWorks). Bu ro'yxatdagi yozuvlar
@@ -82,10 +85,6 @@ var manualPublications = [
     venue: "International Journal of Research Publication and Reviews",
     year: 2025,
     type: "journal",
-    desc: {
-      uz: "Mamlakatlarga xos makroiqtisodiy va moliyaviy xatarlarni empirik baholash usullari — AL-8023082021-sonli loyiha natijalari asosida.",
-      en: "An empirical approach to assessing country-specific macroeconomic and financial risks, based on the results of project No. AL-8023082021.",
-    },
     links: [
       { label: VIEW, url: "https://doi.org/10.5281/zenodo.17845196" },
     ],
@@ -120,10 +119,6 @@ var manualPublications = [
     venue: "Journal of Sustainable Development and Green Technology, 4(2), 54–61",
     year: 2024,
     type: "journal",
-    desc: {
-      uz: "Ish haqi o'sishining O'zbekistonda inflatsiyaga ta'sirini OLS modeli yordamida baholayman va narxlar darajasiga indeksatsiya bo'yicha tavsiyalar beraman.",
-      en: "I evaluate how wage growth affects inflation in Uzbekistan using an OLS model and offer recommendations on indexation to the price level.",
-    },
     links: [
       { label: VIEW, url: "https://doi.org/10.54216/JSDGT.040206" },
     ],
@@ -134,10 +129,6 @@ var manualPublications = [
     venue: "Fusion: Practice and Applications, 15(2), 112–120",
     year: 2024,
     type: "journal",
-    desc: {
-      uz: "2000–2022 yillar bo'yicha O'zbekiston ma'lumotlari asosida inflatsiya va iqtisodiy o'sish o'rtasidagi bog'liqlikni oddiy regressiya va chegara (threshold) regressiya modellari yordamida tahlil qilaman.",
-      en: "I analyze the relationship between inflation and economic growth in Uzbekistan from 2000–2022 using simple regression and threshold regression models.",
-    },
     links: [
       { label: VIEW, url: "https://www.americaspg.com/articleinfo/3/show/2678" },
       { label: "DOI", url: "https://doi.org/10.54216/FPA.150210" },
@@ -149,10 +140,6 @@ var manualPublications = [
     venue: "Iqtisodiyot: tahlillar va prognozlar, №4(28), 13–21-b.",
     year: 2024,
     type: "journal",
-    desc: {
-      uz: "O'zbekistonda mahallani ijtimoiy-iqtisodiy qo'llab-quvvatlash jamg'armasi tushum va xarajatlarini tahlil qilib, VAR (1) modeli yordamida qisqa muddatli prognoz amalga oshiraman hamda hududiy nomutanosibliklar bo'yicha tavsiyalar beraman.",
-      en: "I analyze the revenues and expenditures of Uzbekistan's Mahalla Socio-Economic Support Fund, produce a short-term forecast using a VAR (1) model, and offer recommendations on the regional disparities identified.",
-    },
     links: [
       { label: VIEW, url: "https://imrs.uz/journals/28" },
       { label: "PDF", url: "https://imrs.uz/files/journals/333773.pdf" },
@@ -164,10 +151,6 @@ var manualPublications = [
     venue: "Iqtisodiyot: tahlillar va prognozlar, №2(26), 15–23-b.",
     year: 2024,
     type: "journal",
-    desc: {
-      uz: "Milliy valyutaning AQSh dollariga nisbatan ayirboshlash kursini ARIMA (1.1.1) va VAR (1) modellari yordamida o'rta muddatga prognozlayman; prognoz aniqligi 97 foizdan yuqori bo'lib, devalvatsiyani pasaytirish bo'yicha tavsiyalar ishlab chiqilgan.",
-      en: "I produce medium-term forecasts of the national currency's exchange rate against the US dollar using ARIMA (1.1.1) and VAR (1) models, with overall forecast accuracy above 97 percent, and develop recommendations for reducing devaluation.",
-    },
     links: [
       { label: VIEW, url: "https://imrs.uz/journals/26" },
       { label: "PDF", url: "https://imrs.uz/files/journals/274055.pdf" },
