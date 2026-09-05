@@ -102,6 +102,11 @@ p {
   border-bottom: 1px solid var(--gold-line);
 }
 
+/* Sarlavha konteyneri kengroq — universitet nomi + 7 ta menyu sig'ishi uchun */
+.site-header .container {
+  max-width: 1240px;
+}
+
 .navbar {
   min-height: var(--nav-height);
   display: flex;
@@ -122,6 +127,11 @@ p {
 .brand:hover {
   color: var(--gold);
   text-decoration: none;
+}
+
+/* Kichik ekranlarda universitet nomi qisqartmaga almashadi */
+.brand-short {
+  display: none;
 }
 
 .nav-right {
@@ -794,7 +804,7 @@ textarea:focus {
    Responsive
    ========================================================================== */
 
-@media (max-width: 1150px) {
+@media (max-width: 1220px) {
   .nav-toggle {
     display: flex;
   }
@@ -854,6 +864,14 @@ textarea:focus {
 }
 
 @media (max-width: 560px) {
+  .brand-full {
+    display: none;
+  }
+
+  .brand-short {
+    display: inline;
+  }
+
   .hero {
     padding: 48px 0 40px;
   }

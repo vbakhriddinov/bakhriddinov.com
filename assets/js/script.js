@@ -3,6 +3,14 @@
 // ==========================================================================
 
 var translations = {
+  // Sarlavhadagi (yuqori chap) yozuv — universitet nomi
+  headerBrand: {
+    uz: "Toshkent Davlat Iqtisodiyot Universiteti",
+    en: "Tashkent State University of Economics",
+  },
+  // Kichik ekranlarda ko'rsatiladigan qisqartma
+  headerBrandShort: { uz: "TDIU", en: "TSUE" },
+  // Footerdagi ism
   brand: { uz: "Viqorjon Bahriddinov", en: "Vikorjon A. Bakhriddinov" },
 
   "nav.bio": { uz: "Men haqimda", en: "Bio" },
