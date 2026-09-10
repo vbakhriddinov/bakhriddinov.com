@@ -102,11 +102,6 @@ p {
   border-bottom: 1px solid var(--gold-line);
 }
 
-/* Sarlavha konteyneri kengroq — universitet nomi + 7 ta menyu sig'ishi uchun */
-.site-header .container {
-  max-width: 1240px;
-}
-
 .navbar {
   min-height: var(--nav-height);
   display: flex;
@@ -804,7 +799,7 @@ textarea:focus {
    Responsive
    ========================================================================== */
 
-@media (max-width: 1220px) {
+@media (max-width: 1080px) {
   .nav-toggle {
     display: flex;
   }

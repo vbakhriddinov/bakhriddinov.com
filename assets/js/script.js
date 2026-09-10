@@ -14,12 +14,12 @@ var translations = {
   brand: { uz: "Viqorjon Bahriddinov", en: "Vikorjon A. Bakhriddinov" },
 
   "nav.bio": { uz: "Men haqimda", en: "Bio" },
-  "nav.teaching": { uz: "Dars berish", en: "Teaching" },
-  "nav.publications": { uz: "Ilmiy nashrlar", en: "Publications" },
+  "nav.teaching": { uz: "Ta'lim", en: "Teaching" },
+  "nav.publications": { uz: "Nashrlar", en: "Publications" },
   "nav.projects": { uz: "Ilmiy loyihalar", en: "Research Projects" },
   "nav.posts": { uz: "Munosabat", en: "Posts" },
   "nav.events": { uz: "Tadbirlar", en: "Events" },
-  "nav.officeHours": { uz: "Qabul vaqtlari", en: "Office Hours" },
+  "nav.officeHours": { uz: "Qabul", en: "Office Hours" },
 
   // ---- Home ----
   "home.pageTitle": {
