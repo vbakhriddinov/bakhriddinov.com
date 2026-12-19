@@ -35,6 +35,65 @@ var VIEW = { uz: "Ko'rish", en: "View" };
 var manualPublications = [
   {
     title:
+      "Sectoral Pass-Through, Diluted Aggregates: A Local Projection Analysis of Administered Energy Price Shocks in Uzbekistan",
+    authors: "Bakhriddinov, V.",
+    venue:
+      "Mehnat iqtisodiyoti va inson kapitali, №1 (Maxsus son)",
+    year: 2026,
+    type: "journal",
+    links: [
+      {
+        label: VIEW,
+        url: "https://laboreconomics.uz/index.php/lehc/article/view/509",
+      },
+      {
+        label: "DOI",
+        url: "https://doi.org/10.67668/LEHC/special2026/509",
+      },
+      {
+        label: "PDF",
+        url: "https://laboreconomics.uz/index.php/lehc/article/download/509/503",
+      },
+    ],
+  },
+  {
+    title:
+      "Manifestation of External Risks in Small Open Economies: A Review of Theoretical and Empirical Studies",
+    authors: "Bakhriddinov, V.",
+    venue: "Nashrlar, 4(1), 6–9",
+    year: 2026,
+    type: "journal",
+    links: [
+      {
+        label: VIEW,
+        url: "https://www.sci-p.uz/index.php/editions/article/view/4773",
+      },
+      {
+        label: "DOI",
+        url: "https://doi.org/10.60078/2026-vol4-iss1-pp6-9",
+      },
+    ],
+  },
+  {
+    title:
+      "O'zbekistonda valyuta kursining shakllanishi va uning inflatsiya darajasiga ta'siri mexanizmi",
+    authors: "Matrizayev, Z., & Bahriddinov, V.",
+    venue: "Yashil iqtisodiyot va taraqqiyot, 4(4)",
+    year: 2026,
+    type: "journal",
+    links: [
+      {
+        label: VIEW,
+        url: "https://yashil-iqtisodiyot-taraqqiyot.uz/journal/index.php/GED/article/view/10027",
+      },
+      {
+        label: "DOI",
+        url: "https://doi.org/10.5281/zenodo.19605275",
+      },
+    ],
+  },
+  {
+    title:
       "Davlat korxonalarini raqamlashtirish orqali moliyaviy faoliyat samaradorligini oshirish istiqbollari",
     authors: "Choriyev, F., & Bakhriddinov, V.",
     venue: "Iqtisodiy taraqqiyot va tahlil, 4(3), 55–62",
