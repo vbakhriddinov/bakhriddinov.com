@@ -76,6 +76,18 @@ var manualPublications = [
   },
   {
     title:
+      "O'zbekistonda ayirboshlash kursining inflyatsiyaga o'tish ta'sirini baholash: ARDL yondashuvi",
+    authors: "Bahriddinov, V.",
+    venue: "Iqtisodiyot: tahlillar va prognozlar, №3(35), 18–29-b.",
+    year: 2026,
+    type: "journal",
+    links: [
+      { label: VIEW, url: "https://imrs.uz/journals/35" },
+      { label: "PDF", url: "https://imrs.uz/files/journals/100802.pdf" },
+    ],
+  },
+  {
+    title:
       "O'zbekistonda valyuta kursining shakllanishi va uning inflatsiya darajasiga ta'siri mexanizmi",
     authors: "Matrizayev, Z., & Bahriddinov, V.",
     venue: "Yashil iqtisodiyot va taraqqiyot, 4(4)",
