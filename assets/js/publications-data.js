@@ -228,6 +228,20 @@ var manualPublications = [
     ],
   },
   {
+    title: "O'zbekistonda inflyatsiyaning determinantlari tahlili: empirik yondashuv",
+    authors: "Bahriddinov, V.",
+    venue: "Scientific Journal of International Finance & Accounting, Issue 5",
+    year: 2022,
+    type: "journal",
+    links: [
+      { label: VIEW, url: "https://interfinance.tsue.uz/?p=2016" },
+      {
+        label: "PDF",
+        url: "https://interfinance.tsue.uz/wp-content/uploads/2022/11/12%D0%92_%D0%90_%D0%91%D0%90%D2%B2%D0%A0%D0%98%D0%94%D0%94%D0%98%D0%9D%D0%9E%D0%92-1.pdf",
+      },
+    ],
+  },
+  {
     title:
       "The Nexus Between Inflation and Economic Growth in Uzbekistan: Threshold Regression Approach",
     authors: "Bakhriddinov, V.",
